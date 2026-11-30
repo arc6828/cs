@@ -8,12 +8,12 @@ $og_description = "เว็บไซต์อย่างเป็นทาง�
 $og_url = "https://cs.vru.ac.th/";
 $og_image = "https://cs.vru.ac.th/images/tcas/pr-2026-09-19.jpg";
 
-// ดึงบทความล่าสุดจากระบบ API พร้อมกำหนด Timeout เพื่อความเสถียร
+// ดึงบทความล่าสุดจากฐานข้อมูล Flat-file ในเครื่อง (json/articles.json)
 $articles = [];
-$ctx = stream_context_create(['http' => ['timeout' => 2]]);
-$raw_articles = @file_get_contents("https://ckartisan.com/api/article/tagged/computer-science", false, $ctx);
-if ($raw_articles) {
-    $articles = json_decode($raw_articles) ?? [];
+$articlesJsonPath = __DIR__ . '/json/articles.json';
+if (file_exists($articlesJsonPath)) {
+    $raw_articles = file_get_contents($articlesJsonPath);
+    $articles = json_decode($raw_articles, true) ?: [];
 }
 ?>
 <!DOCTYPE html>
@@ -418,7 +418,7 @@ if ($raw_articles) {
                             <h2 class="h4 font-weight-bold text-dark mb-0">
                                 <i class="fa fa-newspaper-o text-primary mr-2"></i>ข่าวสารและบทความวิชาการล่าสุด
                             </h2>
-                            <a href="content" class="btn btn-outline-primary btn-sm font-weight-bold">
+                            <a href="content/index.php" class="btn btn-outline-primary btn-sm font-weight-bold">
                                 ดูบทความทั้งหมด <i class="fa fa-arrow-right ml-1"></i>
                             </a>
                         </div>
@@ -428,25 +428,27 @@ if ($raw_articles) {
                             if (!empty($articles)) {
                                 $display_articles = array_slice($articles, 0, 3);
                                 foreach ($display_articles as $art) { 
+                                    $artSlug = $art['slug'] ?? ('article-' . ($art['id'] ?? ''));
+                                    $artTarget = 'content/' . htmlspecialchars($artSlug) . '.php';
                             ?>
                                 <div class="col-md-4 mb-4">
                                     <div class="article-card-home">
-                                        <a href="content/<?= htmlspecialchars($art->id ?? '') ?>">
-                                            <img src="<?= htmlspecialchars($art->image_url ?? 'images/tcas/pr-2026-09-19.jpg') ?>" class="article-thumb" alt="<?= htmlspecialchars($art->title ?? 'บทความ') ?>" loading="lazy">
+                                        <a href="<?= $artTarget ?>">
+                                            <img src="<?= htmlspecialchars($art['image_url'] ?? 'images/tcas/pr-2026-09-19.jpg') ?>" class="article-thumb" alt="<?= htmlspecialchars($art['title'] ?? 'บทความ') ?>" loading="lazy">
                                         </a>
                                         <div class="p-3 d-flex flex-column flex-grow-1">
                                             <div class="text-muted small mb-1">
-                                                <i class="fa fa-calendar-o mr-1"></i> <?= htmlspecialchars($art->pubDate ?? '') ?>
+                                                <i class="fa fa-calendar-o mr-1"></i> <?= htmlspecialchars($art['pubDate'] ?? '') ?>
                                             </div>
                                             <h3 class="h6 font-weight-bold text-dark mb-2" style="line-height: 1.5; font-size: 0.95rem;">
-                                                <a href="content/<?= htmlspecialchars($art->id ?? '') ?>" class="text-dark text-decoration-none">
-                                                    <?= htmlspecialchars(mb_substr($art->title ?? '', 0, 65)) ?>...
+                                                <a href="<?= $artTarget ?>" class="text-dark text-decoration-none">
+                                                    <?= htmlspecialchars(mb_substr($art['title'] ?? '', 0, 65)) ?>...
                                                 </a>
                                             </h3>
                                             <p class="text-secondary small mb-3 flex-grow-1" style="line-height: 1.6;">
-                                                <?= htmlspecialchars(mb_substr(strip_tags($art->first_paragraph ?? ''), 0, 85)) ?>...
+                                                <?= htmlspecialchars(mb_substr(strip_tags($art['first_paragraph'] ?? ''), 0, 85)) ?>...
                                             </p>
-                                            <a href="content/<?= htmlspecialchars($art->id ?? '') ?>" class="btn btn-sm btn-light border font-weight-bold text-primary mt-auto">
+                                            <a href="<?= $artTarget ?>" class="btn btn-sm btn-light border font-weight-bold text-primary mt-auto">
                                                 อ่านต่อ <i class="fa fa-angle-right ml-1"></i>
                                             </a>
                                         </div>
@@ -462,7 +464,7 @@ if ($raw_articles) {
                                         <i class="fa fa-book fa-2x mb-2 text-primary"></i>
                                         <h3 class="h6 font-weight-bold text-dark">ติดตามบทความวิชาการและความรู้ด้านวิทยาการคอมพิวเตอร์</h3>
                                         <p class="small mb-2">อัปเดตบทความและเทคโนโลยีการเขียนโปรแกรม ปัญญาประดิษฐ์ และระบบคลาวด์</p>
-                                        <a href="content" class="btn btn-primary btn-sm font-weight-bold px-3">
+                                        <a href="content/index.php" class="btn btn-primary btn-sm font-weight-bold px-3">
                                             ไปยังหน้ารวมบทความ
                                         </a>
                                     </div>

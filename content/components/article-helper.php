@@ -10,7 +10,7 @@ function get_all_articles() {
         return $articles;
     }
 
-    $jsonPath = __DIR__ . '/../json/articles.json';
+    $jsonPath = __DIR__ . '/../../json/articles.json';
     if (file_exists($jsonPath)) {
         $content = file_get_contents($jsonPath);
         $articles = json_decode($content, true);
@@ -45,7 +45,7 @@ function get_article_by_slug_or_id($key) {
 function get_author_profile($authorName) {
     static $teachers = null;
     if ($teachers === null) {
-        $teachersPath = __DIR__ . '/../json/teacher.json';
+        $teachersPath = __DIR__ . '/../../json/teacher.json';
         if (file_exists($teachersPath)) {
             $data = json_decode(file_get_contents($teachersPath), true);
             $teachers = $data['people'] ?? [];

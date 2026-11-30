@@ -3,12 +3,166 @@
  * บทความ: ประเพณีการละเล่นแข่งจุดลูกหนูของชาวมอญ
  * URL: https://cs.vru.ac.th/content/mon-culture-tradition-luknu-racing
  */
+
+require_once __DIR__ . '/components/article-helper.php';
+
 $slug = 'mon-culture-tradition-luknu-racing';
-include __DIR__ . '/article-layout-top.php';
-?>
+$article = get_article_by_slug_or_id($slug);
 
-<figure><img alt='' src='https://cdn-images-1.medium.com/max/1024/1*IM_fd2L_H69qcEkZxdwoEQ.png' /></figure><p>ประเพณีการละเล่นแข่งจุดลูกหนูของชาวมอญ มีต้นกำเนิดเดิมทีมาจากการเผาศพพระสงฆ์ชั้นผู้ใหญ่ซึ่งจะกระทำบนปราสาทที่ทำเป็นยอดเดียวหรือห้ายอด หรือโลงศพจำลอง ซึ่งยากต่อการขึ้นไปจุดไฟเผา จึงมีการใช้ลูกหนูเป็นตัวจุดไฟไปยังยอดปราสาทนั้น แต่ต่อมาได้ประยุกต์มาเป็นการละเล่นจนกลายเป็นประเพณีในการแข่งขันสำหรับชาวมอญที่จะยังคงจัดขึ้นเพื่ออนุรักษ์ประเพณีนี้ไว้ โดยจะจัดขึ้นในงานเผาศพพระสงฆ์ชั้นผู้ใหญ่ และประเพณีสงกรานต์ของทุกปี โดยจะมีการแข่งขันกันระหว่างชาวบ้านตัวแทนจากวัดมอญต่างๆ ในจังหวัดปทุมธานี และจะหมุนเวียนเปลี่ยนกันไปเป็นเจ้าภาพในการจัดงาน ซึ่งแต่ละวัดก็จะมีการทำลูกหนูเตรียมไว้เพื่อเข้าร่วมการแข่งขัน</p><p><a href='https://www.samkhok.org/'>กลับสู่หน้าหลัก samkhok.org</a></p><h3>การจัดเตรียมลูกหนูสำหรับการแข่งขัน</h3><p>ในการจัดเตรียมลูกหนูที่จะมาใช้ในการแข่งขันนั้น จะนิยมทำจากไม้ไผ่หรือไม้มะม่วง ซึ่งสามารถหาได้ง่าย มีราคาไม่แพง ขนาดก็จะแตกต่างกันไปตั้งแต่ 80 เซนติเมตร ไปจนถึง 150 เซนติเมตร โดยประมาณ กลึงให้เป็นท่อนทรงกระบอกมีลักษณะป่องตรงกลาง เจาะกระบอกให้ทะลุเป็นรูกลมสำหรับอัดดินปืนเข้าไปข้างใน แล้วอุดหัวท้ายทั้งสองด้านให้แน่น ซึ่งแต่ละวัดจะมีวิธีการอัด เช่น อัดด้วยเครื่องจักรก็จะมีความรวดเร็ว อัดด้วยมือก็จะมีความแน่นสม่ำเสมอกัน และมีส่วนผสมของดินปืนที่แตกต่างกันไป ซึ่งมีส่วนประสมของดินประสิว ถ่าน กำมะถัน และใช้ดินเหนียวในการอุดทัวท้าย และสามารถตกแต่งลูกหนูให้สวยงามได้ตามความต้องการ</p><figure><img alt='' src='https://cdn-images-1.medium.com/max/1024/1*vQf_AkBgP9lkyLr7pdSIfA.png' /><figcaption>การจัดเตรียมลูกหนู</figcaption></figure><p>โดยส่วนใหญ่ก็จะมีการเขียนชื่อวัดที่สังกัดลงไปด้วย เหล่านี้ถือเป็นเคล็ดลับที่จะเป็นเทคนิคทำให้ลูกหนูวิ่งได้เร็วเหนือคู่แข่งทีมอื่นๆ ในการเตรียมลูกหนูแต่ละครั้งนั้น จะต้องมีการทำลูกหนูเตรียมไว้จำนวน 12–14 ลูก เนื่องจากจำนวนรอบในการแข่งขันนั้นมีทั้งหมด 12 รอบด้วยกัน</p><figure><img alt='' src='https://cdn-images-1.medium.com/max/600/1*anYbQlHllutmMmqLmdhCGg.png' /><figcaption>การเขียนชื่อวัดที่สังกัดลงไป</figcaption></figure><p>เมื่อถึงวันแข่งขันแต่ละวัดก็จะจัดขบวนแห่ลูกหนู อาจจะจัดเป็นขบวนประเภทสวยงาม ประเภทความคิด หรือประเภทตลกขบขันก็ได้ ซึ่งผู้ที่เข้าร่วมขบวนแห่แต่ละทีมจะมีการใส่เสื่อทีมที่เหมือนกัน จัดขบวนแห่ลูกหนูก็จะนำด้วยกลองยาวหรือแตรวง มีป้ายบอกชื่อวัดที่เข้าร่วม และมีนางรำเต้นรำตามจังหวะเพลง จนถึงบริเวณงานคณะกรรมการตัดสินก็จะให้คะแนนไปด้วย ก่อนที่จะทำการแข่งขันจะต้องนำลูกหนูแห่รอบเมรุเวียนซ้ายเสียสามรอบก่อน แล้วจึงแห่ออกไปยังสนามแข่งขัน</p><h3>แข่งขันกันยังไง?</h3><p>ก่อนการแข่งขันในแต่ละครั้งจะมีการให้แต่ละวัดจับสลากหมายเลขสายเพื่อเรียงลำดับในการแข่งขัน หลังจากนั้นก็จะนำลูกหนูไปห้อยไว้ที่ลวดสลิง เมื่อพร้อมที่จะปล่อยตัว ก็จะชักลวดสลิงประจำสายให้สูงขึ้นเพื่อเตรียมปล่อยตัวลูกหนู โดยจะดูธงสัญญาณจากฝั่งปราสาทว่าพร้อมหรือยังซึ่งจะใช้ธงสีขาว (พร้อม) หรือ สีแดง (ไม่พร้อม) เมื่อพร้อมแล้วก็จะจุดลูกหนู โดยใช้คบเพลิงจุดสายชนวนเพื่อให้เกิดประกายไฟลามเข้าไประเบิดดินปืนที่อยู่ข้างในและเป็นแรงส่งให้ตัวกระบอกลูกหนูวิ่งไปด้านหน้าตามลวดสลิงที่ขึงไว้ให้ไปชนกับเขื่อนซึ่งตั้งอยู่ด้านหน้าห่างไป 40–50 เมตร โดยประมาณ จากนั้นลูกหนูจะหลุดจากลวดสลิงและพุ่งไปเพื่อทำลายปราสาทที่อยู่ด้านหน้า ในการแข่งขันจะเรียงลำดับจากสายที่ 1 2 3 ไปเรื่อยๆ จนครบสาย และจะวนรอบใหม่จบหมดลูกหนู</p><figure><img alt='' src='https://cdn-images-1.medium.com/max/807/1*jhyte84wf0YZuKOeNuLsCg.png' /><figcaption>นำลูกหนูไปห้อยไว้ที่ลวดสลิง</figcaption></figure><p>ในการแข่งขันจะมีกติกา คือ ตัวปราสาทที่ตั้งอยู่ด้านหน้าเพื่อให้ลูกหนูมาชนนั้น จะมีหลายยอด ซึ่งแต่ละยอดก็จะมีรางวัลแตกต่างกันไป โดยทั่วไปจะมียอดใหญ่ 3–5 ยอด (รางวัลใหญ่เรียงลำดับกันไป) และป้ายเล็กอีกมากมาย (รางวัลเล็ก) เพื่อเป็นแรงจูงใจในการแข่งขัน เมื่อลูกหนูถูกจุดและวิ่งมาชนกับปราสาทยอดใดจนทำให้ปลายยอดของปราสาทนั้นตกลงสู่พื้นได้ หรือชนป้ายเล็กใดล้ม ก็จะได้รางวัลนั้นๆ ไป</p><figure><img alt='' src='https://cdn-images-1.medium.com/max/807/1*M2dtr0qsiMdHu48PljELTQ.png' /><figcaption>จุดฉนวนลูกหนู</figcaption></figure><h3>บรรยากาศในงานแข่งขัน</h3><p>บรรยากาศในการแข่งขัน คณะลูกหนูจากวัดต่างๆ จะมีการแต่งตัวแฟนซี หรือใส่เสื้อทีมที่เหมือนกัน ซึ่งแสดงถึงความสามัคคีกลมเกลียว มีการพากษ์เสียงบรรยายในการแข่งขันของโฆษกที่ตื่นเต้น เร้าใจ สร้างความฮึกเหิมให้กับผู้เข้าแข่งขันและผู้ชมข้างสนามให้สนุกสนานไปกับการเชียร์ทีมของตนเอง</p><figure><img alt='' src='https://cdn-images-1.medium.com/max/807/1*XWhj6DumZVbdLU4nsw-vIA.png' /><figcaption>เขื่อนที่ให้ลูกหนูมาชน</figcaption></figure><p>ประเพณีจุดลูกหนูของชาวมอญนั้นเคยมีการละเล่นอยู่หลายจังหวัดในภาคกลาง แต่ในปัจจุบันคงหลงเหลือเพียงจังหวัดปทุมธานีที่ยังมีการสืบสานอนุรักษ์ประเพณีการละเล่นนี้ไว้ ผู้เฒ่าผู้แก่ในชุมชนมีความต้องการอยากให้ลูกหลานสืบทอดประเพณีนี้ให้คงอยู่สืบไป</p><figure><img alt='' src='https://cdn-images-1.medium.com/max/598/1*5esvPL9PkCboOP5DFmPurg.png' /><figcaption>ปราสาทหลายยอดและป้ายเล็กๆ รอบปราสาท</figcaption></figure><h3>เรียบเรียงเนื้อหาโดย</h3><p>อาจารย์ปัณณรัตน์ วงศ์พัฒนานิภาส และ อาจารย์ณัฐรดี อนุพงค์</p><h3>กลับสู่หน้าหลัก samkhok.org</h3><p><a href='https://www.samkhok.org/'>สามโคก - ดินแดนแห่งภูมิปัญญาท้องถิ่นริมสองฝั่งเจ้าพระยา</a></p><img src='https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=a483adc7cad0' width='1' height='1' alt=''><hr><p><a href='https://blog.samkhok.org/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9E%E0%B8%93%E0%B8%B5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B9%81%E0%B8%82%E0%B9%88%E0%B8%87%E0%B8%88%E0%B8%B8%E0%B8%94%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%B9%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B8%A1%E0%B8%AD%E0%B8%8D-a483adc7cad0'>ประเพณีการละเล่นแข่งจุดลูกหนูของชาวมอญ</a> was originally published in <a href='https://blog.samkhok.org'>samkhok.org</a> on Medium, where people are continuing the conversation by highlighting and responding to this story.</p>
+$articleId       = $article['id'] ?? '';
+$articleSlug     = $article['slug'] ?? $slug;
+$title           = $article['title'] ?? 'บทความ';
+$firstPara       = $article['first_paragraph'] ?? '';
+$imageUrl        = !empty($article['image_url']) ? $article['image_url'] : 'https://cs.vru.ac.th/images/logo5.png';
+$creator         = $article['creator'] ?? 'วิทยาการคอมพิวเตอร์ มรภ.วไลยอลงกรณ์';
+$pubDate         = $article['pubDate'] ?? date('Y-m-d H:i:s');
+$updatedAt       = $article['updated_at'] ?? $pubDate;
+$categories      = is_array($article['category'] ?? null) ? $article['category'] : ['วิทยาการคอมพิวเตอร์'];
+$readingTime     = $article['reading_time_minutes'] ?? 3;
 
-<?php
-include __DIR__ . '/article-layout-bottom.php';
+$primaryCategory = !empty($categories[0]) ? $categories[0] : 'วิทยาการคอมพิวเตอร์';
+$authorProfile   = get_author_profile($creator);
+$relatedArticles = get_related_articles($articleId, $categories, 3);
+
+// SEO Meta Variables for layouts/meta.php
+$canonicalUrl    = "https://cs.vru.ac.th/content/{$articleSlug}";
+$og_url          = $canonicalUrl;
+$og_type         = "article";
+$og_title        = "{$title} | วิทยาการคอมพิวเตอร์ มรภ.วไลยอลงกรณ์";
+$og_description  = mb_substr(strip_tags($firstPara), 0, 160) . '...';
+$og_image        = $imageUrl;
+$root_path       = "../";
 ?>
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <?php include(__DIR__ . "/../layouts/meta.php"); ?>
+    <?php include(__DIR__ . "/components/article-styles.php"); ?>
+</head>
+
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+    <!-- Reading Progress Bar -->
+    <div id="readingProgressBar"></div>
+
+    <!-- Main Navigation Header -->
+    <?php include(__DIR__ . "/../layouts/navbar.php"); ?>
+
+    <main class="content">
+        <!-- Sub-bar: Breadcrumb & Quick Info -->
+        <?php include(__DIR__ . "/components/article-subbar.php"); ?>
+
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-9 col-xl-8">
+                    <!-- Article Header / Hero -->
+                    <?php include(__DIR__ . "/components/article-header.php"); ?>
+
+                    <!-- Floating Table of Contents -->
+                    <div id="tocContainer" class="article-toc" style="display: none;">
+                        <div class="toc-title"><i class="fa fa-list-ul"></i> สารบัญเนื้อหา</div>
+                        <ul id="tocList"></ul>
+                    </div>
+
+                    <!-- Article Body Content -->
+                    <article class="article-body">
+                        <p class="lead">
+                            ประเพณีการละเล่นแข่งจุดลูกหนูของชาวมอญ มีต้นกำเนิดเดิมมาจากการจุดเพลิงประชุมเพลิงสรีระสังขารพระเถระชั้นผู้ใหญ่ ซึ่งกระทำบนปราสาทจำลองยอดเดียวหรือห้ายอดที่สร้างขึ้นอย่างวิจิตรบรรจงและมีความสูง การขึ้นไปจุดไฟโดยตรงทำได้ยาก จึงมีการประดิษฐ์ "ลูกหนู" ซึ่งเป็นดินปืนบรรจุในกระบอกไม้พุ่งไปตามลวดสลิงเพื่อเป็นตัวจุดไฟไปยังยอดปราสาท ต่อมาจึงได้ประยุกต์และพัฒนาเป็นการละเล่นแข่งขันทางวัฒนธรรมอันทรงคุณค่าที่สืบทอดกันมาจนถึงปัจจุบัน
+                        </p>
+
+                        <h2>ประวัติความเป็นมาและคุณค่าทางวัฒนธรรม</h2>
+                        <p>
+                            ประเพณีแข่งจุดลูกหนูในปัจจุบันจัดขึ้นเพื่ออนุรักษ์มรดกทางวัฒนธรรมของชาวไทยเชื้อสายมอญ โดยมักจัดขึ้นในงานประชุมเพลิงพระสงฆ์ชั้นผู้ใหญ่ และในงานประเพณีสงกรานต์ของทุกปี โดยตัวแทนชาวบ้านจากวัดมอญต่างๆ ในพื้นที่จังหวัดปทุมธานี (โดยเฉพาะอำเภอสามโคก) จะหมุนเวียนเปลี่ยนกันเป็นเจ้าภาพ แต่ละวัดจะระดมช่างฝีมือและชาวบ้านร่วมแรงร่วมใจกันประดิษฐ์ลูกหนูและจัดริ้วขบวนแห่อย่างยิ่งใหญ่
+                        </p>
+
+                        <h2>การจัดเตรียมลูกหนูสำหรับการแข่งขัน</h2>
+                        <p>
+                            การทำลูกหนูจะนิยมใช้ไม้ไผ่หรือไม้มะม่วง ซึ่งเป็นไม้ในท้องถิ่นที่มีน้ำหนักเบาและเนื้อเหนียว ขนาดของกระบอกไม้มีความยาวตั้งแต่ 80 เซนติเมตร ถึง 150 เซนติเมตร โดยนำมากลึงเป็นท่อนทรงกระบอกป่องตรงกลาง เจาะรูกลวงทะลุเพื่ออัดดินปืนเข้าไปข้างใน แล้วอุดหัวท้ายทั้งสองด้านให้แน่นหนา
+                        </p>
+                        <p>
+                            สูตรดินปืนประกอบด้วย ดินประสิว ถ่านไม้ และกำมะถัน ในสัดส่วนที่เป็นภูมิปัญญาสืบทอดกันมา การอัดดินปืนอาจทำด้วยมือหรือเครื่องจักร เพื่อให้ดินปืนแน่นสม่ำเสมอ หัวท้ายอุดด้วยดินเหนียวและตกแต่งลวดลายให้สวยงาม พร้อมเขียนชื่อวัดหรือชื่อทีมลงบนตัวลูกหนู โดยในการแข่งขันแต่ละครั้ง แต่ละทีมจะต้องเตรียมลูกหนูไว้ประมาณ 12–14 ลูก เพื่อแข่งขันให้ครบทั้ง 12 รอบ
+                        </p>
+
+                        <figure class="my-4 text-center">
+                            <img alt="การจัดเตรียมลูกหนู" class="img-fluid rounded shadow-sm" src="https://cdn-images-1.medium.com/max/1024/1*vQf_AkBgP9lkyLr7pdSIfA.png" />
+                            <figcaption class="text-muted mt-2 small"><i class="fa fa-info-circle"></i> การจัดเตรียมกระบอกลูกหนูและอัดดินปืน</figcaption>
+                        </figure>
+
+                        <figure class="my-4 text-center">
+                            <img alt="การเขียนชื่อวัดและประดับลวดลาย" class="img-fluid rounded shadow-sm" src="https://cdn-images-1.medium.com/max/600/1*anYbQlHllutmMmqLmdhCGg.png" />
+                            <figcaption class="text-muted mt-2 small"><i class="fa fa-info-circle"></i> การประดับชื่อวัดและลวดลายลงบนตัวลูกหนู</figcaption>
+                        </figure>
+
+                        <h2>ขบวนแห่และพิธีกรรมก่อนการแข่งขัน</h2>
+                        <p>
+                            เมื่อถึงวันงาน แต่ละวัดจะจัดขบวนแห่ลูกหนู มีทั้งประเภทขบวนสวยงาม ขบวนความคิดสร้างสรรค์ และประเภทขบขัน โดยผู้ร่วมขบวนจะสวมใส่เสื้อทีมเดียวกัน มีขบวนกลองยาว แตรวง ป้ายวัด และนางรำร่ายรำอย่างสนุกสนาน ก่อนจะเริ่มการแข่งขันอย่างเป็นทางการ ขบวนลูกหนูจะแห่เวียนรอบเมรุหรือปะรำพิธีทวนเข็มนาฬิกา (เวียนซ้าย) 3 รอบ เพื่อแสดงความเคารพ จากนั้นจึงเคลื่อนขบวนเข้าสู่สนามแข่งขัน
+                        </p>
+
+                        <h2>กติกาและวิธีการแข่งขัน</h2>
+                        <p>
+                            ก่อนเริ่มการแข่งขัน คณะกรรมการจะให้ตัวแทนแต่ละวัดจับสลากหมายเลขสายการแข่งขัน จากนั้นจะนำลูกหนูไปแขวนคล้องไว้กับลวดสลิงเหล็กกล้าที่ขึงตึงไปยังเป้าหมายด้านหน้า:
+                        </p>
+                        <ul>
+                            <li><strong>การปล่อยตัว:</strong> เมื่อสัญญาณธงขาวจากฝั่งปราสาทแสดงความพร้อม ทีมผู้จุดจะใช้คบเพลิงจุดชนวนดินปืน แรงขับของดินปืนจะส่งให้กระบอกลูกหนูพุ่งทะยานไปข้างหน้าด้วยความเร็วสูงไปตามแนวลวดสลิง</li>
+                            <li><strong>เขื่อนและเป้าหมาย:</strong> ลวดสลิงจะขึงไปยัง "เขื่อน" ซึ่งตั้งห่างออกไปประมาณ 40–50 เมตร เมื่อลูกหนูวิ่งถึงปลายทางจะหลุดออกจากสายสลิงและพุ่งเข้าชนยอดปราสาทจำลอง</li>
+                            <li><strong>การตัดสินคะแนน:</strong> ปราสาทจำลองจะมีหลายยอด (ยอดใหญ่ 3–5 ยอด และป้ายรางวัลเล็กๆ โดยรอบ) หากลูกหนูพุ่งชนยอดปราสาทใดจนยอดหักพังหรือชนป้ายล้ม ทีมนั้นก็จะได้รับรางวัลตามระดับยอดปราสาทที่ทำลายได้</li>
+                        </ul>
+
+                        <div class="row my-4">
+                            <div class="col-md-6 mb-3 text-center">
+                                <figure>
+                                    <img alt="นำลูกหนูไปห้อยไว้ที่ลวดสลิง" class="img-fluid rounded shadow-sm" src="https://cdn-images-1.medium.com/max/807/1*jhyte84wf0YZuKOeNuLsCg.png" />
+                                    <figcaption class="text-muted mt-2 small">การติดตั้งลูกหนูเข้ากับลวดสลิงนำวิถี</figcaption>
+                                </figure>
+                            </div>
+                            <div class="col-md-6 mb-3 text-center">
+                                <figure>
+                                    <img alt="การจุดสายชนวนลูกหนู" class="img-fluid rounded shadow-sm" src="https://cdn-images-1.medium.com/max/807/1*M2dtr0qsiMdHu48PljELTQ.png" />
+                                    <figcaption class="text-muted mt-2 small">การจุดสายชนวนเพื่อปล่อยลูกหนูทะยานไปข้างหน้า</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+
+                        <h2>บรรยากาศและการสืบสานประเพณี</h2>
+                        <p>
+                            บรรยากาศในงานเต็มไปด้วยความตื่นเต้นเร้าใจ เสียงพากย์สดของโฆษกสนามและเสียงเชียร์รอบทิศทางสร้างความสามัคคีและความครึกครื้นอย่างยิ่ง ประเพณีแข่งจุดลูกหนูในอดีตเคยมีอยู่ในหลายจังหวัดลุ่มน้ำเจ้าพระยา แต่ปัจจุบันยังคงอนุรักษ์ไว้อย่างเข้มแข็งที่สุดในจังหวัดปทุมธานี โดยชุมชนและเยาวชนรุ่นใหม่ยังคงร่วมมือกันสืบทอดภูมิปัญญานี้ต่อไป
+                        </p>
+
+                        <div class="row my-4">
+                            <div class="col-md-6 mb-3 text-center">
+                                <figure>
+                                    <img alt="เขื่อนและปราสาทเป้าหมาย" class="img-fluid rounded shadow-sm" src="https://cdn-images-1.medium.com/max/807/1*XWhj6DumZVbdLU4nsw-vIA.png" />
+                                    <figcaption class="text-muted mt-2 small">แนวเขื่อนและจุดติดตั้งเป้าหมายปราสาท</figcaption>
+                                </figure>
+                            </div>
+                            <div class="col-md-6 mb-3 text-center">
+                                <figure>
+                                    <img alt="ยอดปราสาทจำลองสำหรับการแข่งขัน" class="img-fluid rounded shadow-sm" src="https://cdn-images-1.medium.com/max/598/1*5esvPL9PkCboOP5DFmPurg.png" />
+                                    <figcaption class="text-muted mt-2 small">ยอดปราสาทจำลองและป้ายคะแนนรางวัล</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+
+                        <div class="alert alert-light border mt-4">
+                            <h5><i class="fa fa-landmark text-primary"></i> แหล่งเรียนรู้ภูมิปัญญาท้องถิ่น</h5>
+                            <p class="mb-0">เรียนรู้เรื่องราววัฒนธรรม ประเพณี และภูมิปัญญาชุมชนริมฝั่งแม่น้ำเจ้าพระยาเพิ่มเติมได้ที่ <a href="https://www.samkhok.org/" target="_blank" rel="noopener">samkhok.org - ชุมชนสามโคก เมืองแห่งภูมิปัญญา</a></p>
+                        </div>
+                    </article>
+
+                    <!-- Article Social Share & Author Card -->
+                    <?php include(__DIR__ . "/components/article-footer.php"); ?>
+
+                    <!-- Related Articles -->
+                    <?php include(__DIR__ . "/components/article-related.php"); ?>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer & Scripts -->
+    <?php include(__DIR__ . "/../layouts/footer-content.php"); ?>
+    <?php include(__DIR__ . "/../layouts/scripts.php"); ?>
+    <?php include(__DIR__ . "/components/article-scripts.php"); ?>
+</body>
+
+</html>

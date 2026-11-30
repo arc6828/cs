@@ -69,7 +69,7 @@
               <li><a href="<?php echo $root_path; ?>publication.php">ผลงานวิจัยและตีพิมพ์</a></li>
               <li><a href="<?php echo $root_path; ?>publication-dashboard.php">สถิติและผลกระทบงานวิจัย</a></li>
               <li><a href="<?php echo $root_path; ?>admission.php">รับสมัครนักศึกษา</a></li>
-              <li><a href="<?php echo $root_path; ?>content">บทความ</a></li>
+              <li><a href="<?php echo $root_path; ?>content/index.php">บทความ</a></li>
               <li><a href="<?php echo $root_path; ?>contact.php">ติดต่อเรา</a></li>
             </ul>
           </div>

@@ -22,6 +22,11 @@
 
 เรายึดถือแนวทาง **"วิธีประกอบชิ้นส่วนย่อย"** โดยปล่อยให้ทุกหน้ามีโครงสร้างแท็ก `<!DOCTYPE html>`, `<html>`, `<head>`, `<body>` เปิดและปิดแบบสมบูรณ์ในตัวเอง เพื่อรองรับการจับคู่แท็กและการจัดรูปแบบอัตโนมัติ (Format Document) ในโปรแกรมแก้ไขโค้ด (IDE เช่น VS Code)
 
+> [!IMPORTANT]
+> **ข้อกำหนดสำคัญเรื่องคลาส `.content` (Sticky Navbar Offset):**
+> เนื่องจากแถบเมนูนำทางด้านบน (`layouts/navbar.php`) เป็นแบบ **Fixed/Sticky Top** ลอยอยู่ตลอดเวลา ในไฟล์ [`layouts/meta.php`](layouts/meta.php#L148-L151) จึงกำหนด CSS ให้ `.content { padding-top: 90px; padding-bottom: 90px; }` 
+> **ดังนั้น ทุกหน้าเว็บจะต้องห่อหุ้มเนื้อหาด้วย `<main class="content">` (หรือ `<div class="content">`) เสมอ** เพื่อดันระยะห่างด้านบน 90px ป้องกันไม่ให้ Navbar ลอยทับหัวข้อหรือเนื้อหาด้านบนสุดของหน้าเว็บ
+
 ### ตัวอย่างโครงสร้างหน้าเพจมาตรฐาน (สำหรับการสร้างหน้าใหม่ หรือแก้ไขหน้าเดิม)
 
 เมื่อสร้างไฟล์หน้าเว็บใหม่ที่โฟลเดอร์หลัก (Root) ให้ใช้รูปแบบโครงสร้างนี้เป็นมาตรฐานหลัก:
@@ -39,14 +44,25 @@ $og_image = "images/logo.png"; // รูปภาพแสดงเวลาแ�
     <!-- 2. รวมแท็ก <head>, โหลด CSS Bootstrap 4.5, ฟอนต์ Prompt และ CookieWow -->
     <?php include("layouts/meta.php"); ?>
 </head>
-<body>
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
     <!-- 3. รวมสคริปต์เมนูนำทาง Navbar ด้านบน -->
     <?php include("layouts/navbar.php"); ?>
 
-    <!-- 4. ส่วนเนื้อหาเฉพาะของหน้านี้ (เขียนแท็กเปิด-ปิดให้จับคู่กันได้อย่างสมบูรณ์) -->
-    <main class="container py-5">
-        <h1 class="font-weight-bold mb-4">ชื่อหัวข้อหน้าเว็บ</h1>
-        <p class="lead">เนื้อหาและข้อมูลแสดงผลในหน้านี้...</p>
+    <!-- 4. ส่วนเนื้อหาเฉพาะของหน้านี้ 
+         ใช้ <main class="content"> เพื่อเว้นระยะ padding-top 90px หลบ Navbar และได้ Semantic SEO -->
+    <main class="content">
+        <div class="container py-4">
+            <!-- Breadcrumb Navigation (ตัวอย่าง) -->
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb bg-transparent p-0 mb-3" style="font-size: 0.9rem;">
+                    <li class="breadcrumb-item"><a href="index.php" class="text-primary">หน้าหลัก</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">ชื่อหัวข้อหน้าเว็บ</li>
+                </ol>
+            </nav>
+
+            <h1 class="font-weight-bold mb-4 text-dark">ชื่อหัวข้อหน้าเว็บ</h1>
+            <p class="lead text-secondary">เนื้อหาและข้อมูลแสดงผลในหน้านี้...</p>
+        </div>
     </main>
 
     <!-- 5. รวมเนื้อหาส่วนท้ายของเว็บ (ข้อมูลติดต่อหลักสูตรและลิขสิทธิ์) -->

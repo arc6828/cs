@@ -3,12 +3,186 @@
  * บทความ: หลักสูตรวิทยาการคอมพิวเตอร์ ภาคจันทร์ถึงศุกร์กับเสาร์อาทิตย์เหมือนหรือต่างกันอย่างไร?
  * URL: https://cs.vru.ac.th/content/weekday-vs-weekend-computer-science-comparison
  */
+
+require_once __DIR__ . '/components/article-helper.php';
+
 $slug = 'weekday-vs-weekend-computer-science-comparison';
-include __DIR__ . '/article-layout-top.php';
-?>
+$article = get_article_by_slug_or_id($slug);
 
-<figure><img alt='' src='https://cdn-images-1.medium.com/max/1024/1*0qT4tIgZI4FGAAg6T4fcZg.png' /><figcaption>เรียนต่อป.ตรี เลือก จันทร์ — ศุกร์ หรือ เสาร์ — อาทิตย์ แบบไหนดีกว่ากัน</figcaption></figure><p>นักศึกษาที่จบหลักสูตรหลักสูตรวิทยาการคอมพิวเตอร์ทุกคนไม่ว่าจะจบจากภาคไหนก็ตาม จะได้รับวุฒิเป็นวิทยาศาสตร์บัณฑิต (วท.บ.) เหมือนกัน พูดง่ายๆ ก็คือผลลัพธ์สุดท้ายนั้นเหมือนกันแต่จะมีรายละเอียดบางประการเท่านั้นที่แตกต่าง ซึ่งจะอธิบายเพิ่มเติมในรายละเอียดด้านล่าง</p><ol><li><strong>สถานะนักศึกษาระหว่างศึกษาอยู่</strong></li></ol><p>นักศึกษาที่เรียนจันทร์ถึงศุกร์ จะเรียกว่า “นักศึกษาเต็มเวลาจันทร์ถึงศุกร์” และนักที่เรียนเสาร์ถึงอาทิตย์ จะเรียกว่า “นักศึกษาเต็มเวลาเสาร์อาทิตย์” ซึ่งจัดเป็นนักศึกษาของมหาวิทยาลัยเหมือนทั้งคู่เพียงแค่เรียนกันคนละช่วงเวลา สิทธิในการใช้งานทรัพยากรต่างๆ ในมหาวิทยาลัยนั้นมีเท่าเทียมกัน</p><p><strong>2. โครงสร้างหลักสูตร</strong></p><p>โครงสร้างหลักสูตรภาคจันทร์ถึงศุกร์กับหลักสูตรภาคเสาร์อาทิตย์เหมือนกัน เนื่องจากใช้หลักสูตรเดียวกัน ใช้เวลาในการเรียนตามแผน 4 ปีเหมือนกัน แต่หากท่านใดที่เคยได้รับวุฒิ ปวส. หรือ ปริญญาตรีจากสาขาอื่นๆ มาก่อนก็สามารถดำเนินการเรื่องเทียบโอนได้ ตามระเบียบของมหาวิทยาลัย</p><p>การเทียบโอนถ้าหากจบวุฒิ ปวส. จะสามารถเทียบโอนได้อย่างน้อย 15 หน่วยกิต (12%) และถ้าหากจบวุฒิปริญญาตรีมา 1 ใบแล้วจะสามารถเทียบโอนได้อย่างน้อยถึง 30 หน่วยกิต (24%) เลยทีเดียว</p><p><strong>3. เวลาเรียน</strong></p><p>หลักสูตรวิทยาการคอมพิวเตอร์จะเรียนทั้งหมด 4 ปีจบ โดยเวลาเรียนของทั้งสองภาคจะแตกต่างกันเนื่องด้วยจำนวนเวลาเรียนที่ไม่เท่ากันในแต่ละสัปดาห์</p><p>สำหรับหลักสูตรภาคจันทร์ถึงศุกร์ เหมาะกับผู้เรียนที่มีเวลาว่างเพียงพอที่สามารถเรียนในช่วงวันจันทร์ถึงศุกร์ เรียน 5 วันต่อสัปดาห์ แต่ละปีการศึกษาจะเรียนทั้งหมด 2 ภาคเรียน คือ ภาคเรียนที่ 1 (กรกฎาคม-ตุลาคม) และภาคเรียนที่ 2 (พฤศจิกายน-มีนาคม) <strong>ระยะเวลาเรียนประมาณ 9 เดือน ใน 12 เดือน</strong></p><p>สำหรับหลักสูตรภาคเสาร์อาทิตย์ เหมาะกับผู้เรียนที่ไม่มีเวลาว่างเรียนในช่วงวันจันทร์ถึงศุกร์ แต่ว่างในวันเสาร์อาทิตย์ ซึ่งจะเหมาะกับผู้เรียนที่มีงานทำประจำอยู่แล้ว เรียน 2 วันต่อสัปดหา์ แต่ละปีการศึกษาจะเรียนทั้งหมด 3 ภาคเรียนคือภาคเรียนที่ 1 (มิถุนายน-ตุลาคม) ภาคเรียนที่ 2 (พฤศจิกายน-มีนาคม) และภาคเรียนที่ 3 (เมษายน-พฤษภาคม) <strong>ระยะเวลาเรียนประมาณ 11 เดือน ใน 12 เดือน</strong></p><p>บางท่านอาจสงสัยว่าถ้าว่าง แค่วันเสาร์หรือวันอาทิตย์อย่างเดียวสามารถเรียนได้หรือไม่ ในทางทฤษฎีก็สามารถทำได้ใช้เวลาประมาณ 8 ปี แต่ก็ค่อนข้างเสี่ยงในเรื่องของความต่อเนื่องของการเรียน เพราะจะทำให้เรียนไม่ตรงกับเพื่อน ทางที่ดีควรมีเวลาว่างทั้งเสาร์และอาทิตย์จะดีที่สุด</p><p><strong>4. ค่าลงทะเบียนเรียน</strong></p><p>ค่าลงทะเบียนต่อภาคเรียนเท่ากัน คือ 12,000 บาทต่อเทอม โดยสามารถเรียนกี่วิชาก็ได้ (บุฟเฟต์) แต่ต้องไม่เกินจำนวนหน่วนกิตสูงสุดที่สามารถลงทะเบียนได้ แต่เนื่องจากภาคเสาร์ อาทิตย์มีเวลาเทอมน้อยกว่าจึงต้องเรียนเสริมในภาคฤดูร้อนด้วย เพื่อให้สามารถจบได้ใน 4 ปีตามโครงสร้างหลักสูตร</p><ul><li>ภาคจันทร์ถึงศุกร์ จ่าย 2 เทอมต่อปี (ประมาณ 24,000 บาท/ปี)</li><li>ภาคเสาร์ อาทิตย์ จ่าย 2 เทอมครึ่ง ต่อปี (ประมาณ 30,000 บาท/ปี)</li></ul><figure><img alt='' src='https://cdn-images-1.medium.com/max/1024/1*YWvAU5Cr2HOlPCLICnprwQ.png' /></figure><p>อัตราข้างต้นเป็นอัตราที่ใช้กับนักศึกษปีที่ 1–4 หากเรียนไม่จบภายใน 4 ปีตามแผนก็สามารถลงทะเบียนเพิ่มเติมเป็นรายวิชาได้</p><p>สรุปแล้วเรียนภาคจันทร์ถึงศุกร์ก็จะถูกกว่า 6,000 บาท / ปี แต่ต้องมีเวลาว่าง</p><p><strong>5. จำนวนหน่วยกิตที่สามารถลงทะเบียนได้ในแต่ละเทอม</strong></p><ul><li>นักศึกษาภาคจันทร์ถึงศุกร์สามารถลงทะเบียนเรียนในภาคเรียนปกติไม่เกิน 22 หน่วยกิตต่อเทอม</li><li>นักศึกษาเสาร์อาทิตย์สามารถลงทะเบียนเรียนได้ไม่เกิน 15 หน่วยกิตต่อเทอม ด้วยข้อจำกัดของเวลาเรียนที่น้อยกว่า</li></ul><p><strong>credit : อาจารย์วิวัฒน์ ชินนาทศิริกุล</strong></p><figure><img alt='' src='https://cdn-images-1.medium.com/max/1024/0*U9q2WbF1SiBISbkh.jpg' /><figcaption>รับสมัครระดับปริญญาตรี จันทร์ — ศุกร์ และเสาร์ — อาทิตย์</figcaption></figure><h4>ลิงค์สมัครเรียน</h4><p><a href='http://cs.vru.ac.th/tcas.php'>หลักสูตรวิทยาการคอมพิวเตอร์รับสมัครนักศึกษาปริญญาตรี</a></p><img src='https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=704dbe2f6406' width='1' height='1' alt=''><hr><p><a href='https://medium.com/cs-vru/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%B4%E0%B8%A7%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%A8%E0%B8%B8%E0%B8%81%E0%B8%A3%E0%B9%8C%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%AD%E0%B8%B2%E0%B8%97%E0%B8%B4%E0%B8%95%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3-704dbe2f6406'>หลักสูตรวิทยาการคอมพิวเตอร์ ภาคจันทร์ถึงศุกร์กับเสาร์อาทิตย์เหมือนหรือต่างกันอย่างไร?</a> was originally published in <a href='https://medium.com/cs-vru'>Computer Science VRU</a> on Medium, where people are continuing the conversation by highlighting and responding to this story.</p>
+$articleId       = $article['id'] ?? '';
+$articleSlug     = $article['slug'] ?? $slug;
+$title           = $article['title'] ?? 'บทความ';
+$firstPara       = $article['first_paragraph'] ?? '';
+$imageUrl        = !empty($article['image_url']) ? $article['image_url'] : 'https://cs.vru.ac.th/images/logo5.png';
+$creator         = $article['creator'] ?? 'วิทยาการคอมพิวเตอร์ มรภ.วไลยอลงกรณ์';
+$pubDate         = $article['pubDate'] ?? date('Y-m-d H:i:s');
+$updatedAt       = $article['updated_at'] ?? $pubDate;
+$categories      = is_array($article['category'] ?? null) ? $article['category'] : ['วิทยาการคอมพิวเตอร์'];
+$readingTime     = $article['reading_time_minutes'] ?? 3;
 
-<?php
-include __DIR__ . '/article-layout-bottom.php';
+$primaryCategory = !empty($categories[0]) ? $categories[0] : 'วิทยาการคอมพิวเตอร์';
+$authorProfile   = get_author_profile($creator);
+$relatedArticles = get_related_articles($articleId, $categories, 3);
+
+// SEO Meta Variables for layouts/meta.php
+$canonicalUrl    = "https://cs.vru.ac.th/content/{$articleSlug}";
+$og_url          = $canonicalUrl;
+$og_type         = "article";
+$og_title        = "{$title} | วิทยาการคอมพิวเตอร์ มรภ.วไลยอลงกรณ์";
+$og_description  = mb_substr(strip_tags($firstPara), 0, 160) . '...';
+$og_image        = $imageUrl;
+$root_path       = "../";
 ?>
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <?php include(__DIR__ . "/../layouts/meta.php"); ?>
+    <?php include(__DIR__ . "/components/article-styles.php"); ?>
+</head>
+
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+    <!-- Reading Progress Bar -->
+    <div id="readingProgressBar"></div>
+
+    <!-- Main Navigation Header -->
+    <?php include(__DIR__ . "/../layouts/navbar.php"); ?>
+
+    <main class="content">
+        <!-- Sub-bar: Breadcrumb & Quick Info -->
+        <?php include(__DIR__ . "/components/article-subbar.php"); ?>
+
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-9 col-xl-8">
+                    <!-- Article Header / Hero -->
+                    <?php include(__DIR__ . "/components/article-header.php"); ?>
+
+                    <!-- Floating Table of Contents -->
+                    <div id="tocContainer" class="article-toc" style="display: none;">
+                        <div class="toc-title"><i class="fa fa-list-ul"></i> สารบัญเนื้อหา</div>
+                        <ul id="tocList"></ul>
+                    </div>
+
+                    <!-- Article Body Content -->
+                    <article class="article-body">
+                        <p class="lead">
+                            หนึ่งในคำถามยอดฮิตสำหรับผู้ที่สนใจศึกษาต่อระดับปริญญาตรี สาขาวิชาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ ในพระบรมราชูปถัมภ์ คือ <strong>"ภาคปกติ (จันทร์–ศุกร์) กับ ภาคพิเศษ (เสาร์–อาทิตย์) ต่างกันอย่างไร และควรเลือกเรียนแบบไหนดี?"</strong> บทความนี้จะสรุปข้อเปรียบเทียบอย่างละเอียด ทั้งวุฒิการศึกษา ค่าธรรมเนียม และระยะเวลาเรียน เพื่อช่วยให้คุณตัดสินใจได้ง่ายขึ้น
+                        </p>
+
+                        <h2>1. วุฒิการศึกษาและสถานภาพนักศึกษา</h2>
+                        <p>
+                            ไม่ว่าจะสำเร็จการศึกษาจากภาคจันทร์–ศุกร์ หรือ เสาร์–อาทิตย์ บัณฑิตทุกคนจะได้รับวุฒิ <strong>วิทยาศาสตรบัณฑิต สาขาวิชาวิทยาการคอมพิวเตอร์ (วท.บ.)</strong> เหมือนกันทุกประการ มีศักดิ์และสิทธิ์ตามมาตรฐานคุณวุฒิระดับอุดมศึกษาแห่งชาติเท่าเทียมกัน และมีสิทธิ์ในการเข้าถึงทรัพยากร ห้องปฏิบัติการคอมพิวเตอร์ และสิ่งอำนวยความสะดวกของมหาวิทยาลัยเหมือนกันทุกประการ
+                        </p>
+
+                        <h2>2. ตารางเปรียบเทียบภาคปกติ vs ภาคพิเศษ</h2>
+                        <div class="table-responsive my-3">
+                            <table class="table table-bordered table-hover">
+                                <thead class="thead-dark text-center">
+                                    <tr>
+                                        <th style="width: 25%;">ประเด็นเปรียบเทียบ</th>
+                                        <th style="width: 37.5%;">ภาคปกติ (จันทร์–ศุกร์)</th>
+                                        <th style="width: 37.5%;">ภาคพิเศษ (เสาร์–อาทิตย์)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="font-weight-bold bg-light">กลุ่มเป้าหมาย</td>
+                                        <td>ผู้ที่จบ ม.6, ปวช., ปวส. หรือผู้ที่มีเวลาเรียนเต็มเวลาในวันธรรมดา</td>
+                                        <td>ผู้ที่ทำงานประจำ, ต้องการเรียนปริญญาใบที่ 2 หรือสะดวกเฉพาะวันหยุด</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="font-weight-bold bg-light">วันและเวลาเรียน</td>
+                                        <td>เรียนวันจันทร์ – วันศุกร์ (ตามตารางสอน)</td>
+                                        <td>เรียนวันเสาร์ – วันอาทิตย์ (เต็มวัน 08:30 – 17:30 น.)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="font-weight-bold bg-light">จำนวนภาคเรียน / ปี</td>
+                                        <td>2 ภาคเรียนต่อปี (เทอม 1 และ เทอม 2)</td>
+                                        <td>3 ภาคเรียนต่อปี (เทอม 1, เทอม 2 และ ภาคฤดูร้อน)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="font-weight-bold bg-light">ค่าธรรมเนียมการศึกษา</td>
+                                        <td>เหมาจ่าย 12,000 บาท / เทอม<br><span class="text-muted small">(ปีละ ~24,000 บาท)</span></td>
+                                        <td>เหมาจ่าย 12,000 บาท / เทอม<br><span class="text-muted small">(ปีละ ~30,000 บาท รวมภาคฤดูร้อน)</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="font-weight-bold bg-light">การลงทะเบียนหน่วยกิต</td>
+                                        <td>สูงสุดไม่เกิน 22 หน่วยกิต / เทอม</td>
+                                        <td>สูงสุดไม่เกิน 15 หน่วยกิต / เทอม (เนื่องจากเวลาเรียนจำกัด)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="font-weight-bold bg-light">ระยะเวลาเรียนตามแผน</td>
+                                        <td>4 ปี (หรือ 2.5 - 3 ปี กรณีเทียบโอน ปวส./ป.ตรี)</td>
+                                        <td>4 ปี (หรือ 2.5 - 3 ปี กรณีเทียบโอน ปวส./ป.ตรี)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <figure class="my-4 text-center">
+                            <img alt="เปรียบเทียบโครงสร้างค่าธรรมเนียมและภาคเรียน" class="img-fluid rounded shadow-sm" src="https://cdn-images-1.medium.com/max/1024/1*YWvAU5Cr2HOlPCLICnprwQ.png" />
+                            <figcaption class="text-muted mt-2 small"><i class="fa fa-info-circle"></i> ภาพรวมเปรียบเทียบการจัดภาคเรียนและค่าธรรมเนียมการศึกษา</figcaption>
+                        </figure>
+
+                        <h2>3. โครงสร้างหลักสูตรและการเทียบโอน</h2>
+                        <p>
+                            ทั้งสองภาคใช้เล่มหลักสูตรเดียวกัน (จำนวนหน่วยกิตรวมไม่น้อยกว่า 127 หน่วยกิต) สำหรับผู้ที่มีวุฒิ ปวส. หรือ ปริญญาตรี สามารถทำเรื่องเทียบโอนผลการเรียนเพื่อลดจำนวนวิชาและเวลาเรียนได้:
+                        </p>
+                        <ul>
+                            <li><strong>จบวุฒิ ปวส.:</strong> เทียบโอนวิชาศึกษาทั่วไปได้ 15 หน่วยกิตทันที และเทียบโอนวิชาเฉพาะทางได้เพิ่มเติม</li>
+                            <li><strong>จบวุฒิ ปริญญาตรี (ใบที่ 2):</strong> เทียบโอนวิชาศึกษาทั่วไปได้เต็ม 30 หน่วยกิตทันที</li>
+                        </ul>
+
+                        <h2>4. สรุปคำแนะนำ: เลือกแบบไหนเหมาะกับคุณ?</h2>
+                        <div class="row my-3">
+                            <div class="col-md-6 mb-3">
+                                <div class="card h-100 border-primary">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-primary"><i class="fa fa-sun-o"></i> เหมาะกับภาคปกติ (จันทร์–ศุกร์)</h5>
+                                        <ul class="card-text text-muted pl-3">
+                                            <li>เพิ่งสำเร็จการศึกษาระดับ ม.6 หรือ ปวช.</li>
+                                            <li>มีเวลาเต็มที่สำหรับกิจกรรมนักศึกษาและวิถีชีวิตในรั้วมหาวิทยาลัย</li>
+                                            <li>ต้องการประหยัดค่าเล่าเรียนต่อปี (จ่าย 2 เทอม/ปี)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="card h-100 border-success">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-success"><i class="fa fa-briefcase"></i> เหมาะกับภาคพิเศษ (เสาร์–อาทิตย์)</h5>
+                                        <ul class="card-text text-muted pl-3">
+                                            <li>มีงานประจำหรือธุรกิจส่วนตัวในวันธรรมดา</li>
+                                            <li>ต้องการต่อยอดวุฒิ ปวส. สู่ปริญญาตรีโดยไม่ต้องลาออกจากงาน</li>
+                                            <li>ต้องการเรียนปริญญาตรีใบที่ 2 ด้านคอมพิวเตอร์เพื่อเปลี่ยนสายงาน</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="alert alert-info mt-4">
+                            <h5><i class="fa fa-check-circle"></i> พร้อมเริ่มต้นเส้นทางสายเทคโนโลยีแล้วหรือยัง?</h5>
+                            <p class="mb-2">หลักสูตรวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ ในพระบรมราชูปถัมภ์ เปิดรับสมัครนักศึกษาใหม่ทุกปีการศึกษา ทั้งภาคปกติและภาคพิเศษ</p>
+                            <a href="../admission.php" class="btn btn-primary btn-sm"><i class="fa fa-user-plus mr-1"></i> ดูรายละเอียดการรับสมัครและเกณฑ์คุณสมบัติ</a>
+                        </div>
+                    </article>
+
+                    <!-- Article Social Share & Author Card -->
+                    <?php include(__DIR__ . "/components/article-footer.php"); ?>
+
+                    <!-- Related Articles -->
+                    <?php include(__DIR__ . "/components/article-related.php"); ?>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer & Scripts -->
+    <?php include(__DIR__ . "/../layouts/footer-content.php"); ?>
+    <?php include(__DIR__ . "/../layouts/scripts.php"); ?>
+    <?php include(__DIR__ . "/components/article-scripts.php"); ?>
+</body>
+
+</html>

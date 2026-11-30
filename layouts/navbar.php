@@ -81,7 +81,7 @@
                                 </div>
                             </li>
                             <li class="nav-link <?php echo (strpos($req_path, '/content') !== false) ? 'active' : ''; ?>">
-                                <a class="nav-link <?php echo (strpos($req_path, '/content') !== false) ? 'text-primary font-weight-bold' : ''; ?>" href="<?php echo $root_path; ?>content">บทความ</a>
+                                <a class="nav-link <?php echo (strpos($req_path, '/content') !== false) ? 'text-primary font-weight-bold' : ''; ?>" href="<?php echo $root_path; ?>content/index.php">บทความ</a>
                             </li>
                             <li class="nav-link ">
                                 <a class="nav-link" href="<?php echo $root_path; ?>contact.php">ติดต่อเรา</a>

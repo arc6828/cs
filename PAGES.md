@@ -53,11 +53,8 @@
 
 | ไฟล์ | ชื่อหน้า / รายละเอียด |
 | :--- | :--- |
-| [`content/index.php`](content/index.php) | ระบบ Front Controller / Router จัดการ Clean URL (`/content/{slug}`) และ Forward ลิงก์เดิม |
-| [`content/contents.php`](content/contents.php) | หน้ารวมบทความดีไซน์ใหม่ (ค้นหา Real-time, กรองหมวดหมู่, อ่านจาก `json/articles.json`) |
-| [`content/content-detail.php`](content/content-detail.php) | ตัวแปลงเส้นทาง Backward Compatibility สำหรับ ID ตัวเลขเดิม วิ่งเข้าสู่ไฟล์บทความจริง |
-| [`content/article-layout-top.php`](content/article-layout-top.php) | แม่แบบส่วนบน (Breadcrumb, SEO Schema, Reading Progress, TOC, Featured Image) |
-| [`content/article-layout-bottom.php`](content/article-layout-bottom.php) | แม่แบบส่วนล่าง (Share Bar, กล่องข้อมูลอาจารย์, แบนเนอร์รับสมัครเรียน CTA, บทความที่เกี่ยวข้อง) |
+| [`content/index.php`](content/index.php) | หน้ารวมบทความและสาระน่ารู้ (CS-VRU Articles & Knowledge Hub) พร้อมระบบค้นหา Real-time และตัวกรองหมวดหมู่ |
+| [`content/components/`](content/components/) | ชิ้นส่วน UI ย่อยสำหรับบทความ (Styles, Subbar, Header, Footer, Related, Scripts) ตามสถาปัตยกรรม Component Injection |
 | [`content/career-opportunities-computer-science.php`](content/career-opportunities-computer-science.php) | บทความ: อาชีพที่สามารถประกอบได้หลังเรียนจบวิทยาการคอมพิวเตอร์ |
 | [`content/admission-bachelor-computer-science.php`](content/admission-bachelor-computer-science.php) | บทความ: รับสมัครนักศึกษาปริญญาตรี (จันทร์-ศุกร์ และ เสาร์-อาทิตย์) |
 | [`content/student-loan-fund-student-guide.php`](content/student-loan-fund-student-guide.php) | บทความ: กยศ. กองทุนให้กู้ยืมเพื่อการศึกษา |

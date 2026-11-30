@@ -3,12 +3,170 @@
  * บทความ: กยศ. กองทุนให้กู้ยืมเพื่อการศึกษา
  * URL: https://cs.vru.ac.th/content/student-loan-fund-student-guide
  */
+
+require_once __DIR__ . '/components/article-helper.php';
+
 $slug = 'student-loan-fund-student-guide';
-include __DIR__ . '/article-layout-top.php';
-?>
+$article = get_article_by_slug_or_id($slug);
 
-<figure><img alt='' src='https://cdn-images-1.medium.com/max/851/0*UhKCoSPvA9fY5P7z' /></figure><p>กยศ (กองทุนให้กู้ยืมเพื่อการศึกษา) เป็นโครงการที่มีวัตถุประสงค์เพื่อสนับสนุนการศึกษาของนักเรียนและนักศึกษาในระดับต่าง ๆ ในประเทศไทย โดยให้สิทธิ์ในการกู้ยืมเงินเพื่อการศึกษาที่มีดอกเบี้ยต่ำกว่าที่ธนาคารสาขาภาครัฐหรือธนาคารพาณิชย์ปกติกำหนดให้ โครงการนี้เปิดให้บริการแก่นักเรียนและนักศึกษาที่มีความต้องการเงินกู้สำหรับการศึกษา โดยมีอัตราดอกเบี้ยที่ต่ำกว่าดอกเบี้ยที่ธนาคารปกติกำหนด และมีเงื่อนไขการผ่อนชำระที่ยืดหยุ่นมากขึ้น</p><p>นักเรียนและนักศึกษาที่สนใจจะสมัครกยศต้องตรวจสอบเงื่อนไขและวิธีการสมัครในแต่ละปีที่กำหนดโดยสำนักงานคณะกรรมการการอุดมศึกษา นอกจากนี้ยังมีหลักเกณฑ์การพิจารณาสิทธิ์การกู้ยืมเพิ่มเติมที่จะต้องคำนึงถึง เช่น สถานะการเป็นกำลังพล รายได้ของครอบครัว เป็นต้น</p><figure><img alt='' src='https://cdn-images-1.medium.com/max/1000/0*tEJ5u1RV24-SaJNW.jpg' /></figure><h3>ประโยชน์ที่ได้รับ</h3><p>การกู้ยืมจากกยศมีคุณสมบัติและผลประโยชน์ที่นักศึกษาสามารถได้รับได้แก่</p><ol><li>ดอกเบี้ยต่ำ: อัตราดอกเบี้ยที่กยศกำหนดจะต่ำกว่าที่ธนาคารปกติกำหนดให้ ส่วนใหญ่มีการกำหนดอัตราดอกเบี้ยที่แนบแน่นกับอัตราดอกเบี้ยของกองทุนฯ ทำให้นักศึกษาไม่ต้องสนใจถึงการเสียดอกเบี้ยสูงในการกู้ยืมที่ธนาคารเชิงพาณิชย์</li><li>การผ่อนชำระเงินกู้ที่ยืดหยุ่น: นักศึกษาสามารถเลือกแผนการผ่อนชำระเงินกู้ที่เหมาะสมกับสภาพการเงินของตนเอง กยศมีการกำหนดแผนการผ่อนชำระที่ยืดหยุ่นตามรายได้ของนักศึกษาหรือผู้ปกครอง รวมถึงระยะเวลาที่เหมาะสมในการผ่อนชำระเงินกู้</li><li>การคืนเงินเมื่อสำเร็จการศึกษา: นักศึกษาที่สำเร็จการศึกษาและได้รับใบปริญญาสามารถยื่นคำขอขอคืนเงินส่วนที่เหลือจากการกู้ยืมกยศได้ตามเงื่อนไขที่กำหนด ซึ่งนักศึกษาจะได้รับเงินคืนโดยไม่มีดอกเบี้ยหรือค่าใช้จ่ายเพิ่มเติม</li><li>ประโยชน์ทางภาษี: นักศึกษาที่กู้ยืมเงินจากกยศสามารถเบิกเงินที่ใช้จ่ายในการศึกษาเพื่อลดหย่อนภาษีได้ตามกฎหมายภาษีท้องถิ่น และภาษีเงินได้บุคคลธรรมดาของประเทศไทย</li></ol><h3>ข้อควรระวัง</h3><ol><li>การผ่อนชำระเงินกู้: ตรวจสอบแผนการผ่อนชำระเงินกู้ที่กำหนดให้โดยละเอียด และตรวจสอบว่าสามารถรับผิดชอบในการชำระเงินได้ตามเงื่อนไขที่กำหนดหรือไม่ คำนึงถึงรายได้และสภาพการเงินในอนาคตก่อนที่จะตัดสินใจกู้ยืมเพื่อไม่ให้เกิดภาระหนี้ที่เกินความสามารถในการผ่อนชำระ</li><li>เงื่อนไขและข้อจำกัด: อ่านและเข้าใจเงื่อนไขการกู้ยืมอย่างละเอียด เช่น การขอสิทธิ์การกู้ยืมที่ผ่านเกณฑ์ ระยะเวลาการกู้ยืม อัตราดอกเบี้ย และเงื่อนไขการชำระเงิน ตรวจสอบให้แน่ใจว่าคุณสอดคล้องกับข้อกำหนดและข้อจำกัดที่กำหนดไว้</li><li>การเพิ่มหนี้: การกู้ยืมเงินคือการเพิ่มหนี้ในบัญชีของคุณ คิดให้ดีก่อนที่จะกู้ยืมว่าคุณสามารถจัดการกับหนี้เหล่านี้ได้หรือไม่ และวางแผนการจัดการการเงินให้เหมาะสมกับสภาพการเงินของคุณ</li></ol><figure><img alt='' src='https://cdn-images-1.medium.com/max/911/0*xmJE04D68sNyEh76.jpg' /></figure><h3>มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ ในพระบรมราชูปถัมภ์ กับ กยศ.</h3><p>มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ในพระบรมราชูปถัมภ์เป็นสถาบันการศึกษาที่ให้การศึกษาระดับมหาวิทยาลัยในประเทศไทย มีบทบาทสำคัญในการพัฒนาท้องถิ่นและสังคม โดยเน้นการศึกษาที่ให้ความสำคัญกับการประยุกต์ใช้ความรู้ในการพัฒนาท้องถิ่นและสนับสนุนให้นักศึกษามีทักษะที่จำเป็นสำหรับการทำงานในสาขาวิชาที่เลือกเรียน</p><p>กยศ (กองทุนให้กู้ยืมเพื่อการศึกษา) เป็นกองทุนที่จัดตั้งขึ้นโดยรัฐบาลเพื่อให้สนับสนุนการศึกษาแก่นักศึกษา กยศ. มุ่งเน้นให้ความสำคัญกับการให้ค่ายืมเงินที่เหมาะสมแก่นักศึกษาที่มีความจำเป็นในการทำงานวิจัยและการศึกษา เพื่อส่งเสริมให้นักศึกษาสามารถศึกษาต่อในระดับอุดมศึกษาได้โดยไม่ต้องมีภาระหนี้ที่เกินความสามารถ</p><p>นักศึกษาที่มีคุณสมบัติตามที่กำหนดจากกยศ. สามารถยื่นคำขอกู้ยืมเงินเพื่อการศึกษาได้ โดยต้องปฏิบัติตามเงื่อนไขที่กำหนดเพื่อให้ได้รับสิทธิ์ในการกู้ยืม เงินที่กยศ (กองทุนให้กู้ยืมเพื่อการศึกษา) ให้ยืมสามารถใช้ในการชำระค่าเล่าเรียน ค่าใช้จ่ายในการศึกษา เช่น ค่าเทอม ค่าใช้จ่ายในการซื้อหนังสือและเครื่องมือการเรียน ค่าใช้จ่ายในการทำโครงการวิจัยหรือการฝึกประสบการณ์ที่เกี่ยวข้องกับการศึกษา และค่าใช้จ่ายอื่น ๆ ที่เกี่ยวข้องกับการศึกษาในระดับที่กำลังศึกษาอยู่</p><p>อย่างไรก็ตาม คุณควรตรวจสอบเงื่อนไขและข้อจำกัดที่เกี่ยวข้องกับการกู้ยืมจากกยศในมหาวิทยาลัยของคุณเพื่อให้แน่ใจว่าเงื่อนไขการใช้เงินกู้มีความเหมาะสมและสอดคล้องกับความต้องการและวัตถุประสงค์ของคุณในการศึกษา อีกทั้งตรวจสอบว่ามีข้อกำหนดในการชำระเงินกู้ที่เข้าข่ายและสามารถรับผิดชอบได้ตามเงื่อนไขที่กำหนดหรือไม่</p><h3>ขั้นตอนการสมัคร</h3><ul><li>ติดตามประกาศใน Facebook Page <a href='https://www.facebook.com/StudentloanVRU'>https://www.facebook.com/StudentloanVRU</a></li><li>ลงทะเบียนกับทางเพจว่าจะขอยื่นกยศ.</li><li>ส่งเอกสารให้ครบถ้วน</li><li>เจ้าหน้าที่ตรวจสอบเอกสารว่าครบถ้วยหรือไม่</li><li>แก้ไขเอกสาร (ถ้าไม่ครบ)</li><li>ส่งเอกสาร และรอผลการอนุมัติ</li><li>เข้าเรียนกับสถานศึกษาได้</li></ul><h3>ช่องทางติดต่อ</h3><ul><li>Facebook Page : <a href='https://www.facebook.com/StudentloanVRU'>https://www.facebook.com/StudentloanVRU</a></li><li>มีอะไรก็สอบถาม Admin ในเพจได้เลยทาง Chat</li></ul><h3>สมัครเรียนกับเราได้ที่</h3><p><a href='http://cs.vru.ac.th/tcas.php'>หลักสูตรวิทยาการคอมพิวเตอร์รับสมัครนักศึกษาปริญญาตรี</a></p><img src='https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=3a210d84462b' width='1' height='1' alt=''><hr><p><a href='https://medium.com/cs-vru/%E0%B8%81%E0%B8%A2%E0%B8%A8-%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B8%E0%B8%99%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%A2%E0%B8%B7%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2-3a210d84462b'>กยศ. กองทุนให้กู้ยืมเพื่อการศึกษา</a> was originally published in <a href='https://medium.com/cs-vru'>Computer Science VRU</a> on Medium, where people are continuing the conversation by highlighting and responding to this story.</p>
+$articleId       = $article['id'] ?? '';
+$articleSlug     = $article['slug'] ?? $slug;
+$title           = $article['title'] ?? 'บทความ';
+$firstPara       = $article['first_paragraph'] ?? '';
+$imageUrl        = !empty($article['image_url']) ? $article['image_url'] : 'https://cs.vru.ac.th/images/logo5.png';
+$creator         = $article['creator'] ?? 'วิทยาการคอมพิวเตอร์ มรภ.วไลยอลงกรณ์';
+$pubDate         = $article['pubDate'] ?? date('Y-m-d H:i:s');
+$updatedAt       = $article['updated_at'] ?? $pubDate;
+$categories      = is_array($article['category'] ?? null) ? $article['category'] : ['วิทยาการคอมพิวเตอร์'];
+$readingTime     = $article['reading_time_minutes'] ?? 3;
 
-<?php
-include __DIR__ . '/article-layout-bottom.php';
+$primaryCategory = !empty($categories[0]) ? $categories[0] : 'วิทยาการคอมพิวเตอร์';
+$authorProfile   = get_author_profile($creator);
+$relatedArticles = get_related_articles($articleId, $categories, 3);
+
+// SEO Meta Variables for layouts/meta.php
+$canonicalUrl    = "https://cs.vru.ac.th/content/{$articleSlug}";
+$og_url          = $canonicalUrl;
+$og_type         = "article";
+$og_title        = "{$title} | วิทยาการคอมพิวเตอร์ มรภ.วไลยอลงกรณ์";
+$og_description  = mb_substr(strip_tags($firstPara), 0, 160) . '...';
+$og_image        = $imageUrl;
+$root_path       = "../";
 ?>
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <?php include(__DIR__ . "/../layouts/meta.php"); ?>
+    <?php include(__DIR__ . "/components/article-styles.php"); ?>
+</head>
+
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+    <!-- Reading Progress Bar -->
+    <div id="readingProgressBar"></div>
+
+    <!-- Main Navigation Header -->
+    <?php include(__DIR__ . "/../layouts/navbar.php"); ?>
+
+    <main class="content">
+        <!-- Sub-bar: Breadcrumb & Quick Info -->
+        <?php include(__DIR__ . "/components/article-subbar.php"); ?>
+
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-9 col-xl-8">
+                    <!-- Article Header / Hero -->
+                    <?php include(__DIR__ . "/components/article-header.php"); ?>
+
+                    <!-- Floating Table of Contents -->
+                    <div id="tocContainer" class="article-toc" style="display: none;">
+                        <div class="toc-title"><i class="fa fa-list-ul"></i> สารบัญเนื้อหา</div>
+                        <ul id="tocList"></ul>
+                    </div>
+
+                    <!-- Article Body Content -->
+                    <article class="article-body">
+                        <p class="lead">
+                            กองทุนเงินให้กู้ยืมเพื่อการศึกษา (กยศ.) เป็นโครงการสนับสนุนของภาครัฐเพื่อสร้างโอกาสทางการศึกษาให้แก่นักเรียนและนักศึกษาที่มีความประสงค์กู้ยืมเงินเพื่อเป็นค่าเล่าเรียนและค่าใช้จ่ายที่เกี่ยวเนื่องกับการศึกษา ด้วยอัตราดอกเบี้ยต่ำและเงื่อนไขการผ่อนชำระที่ผ่อนปรนหลังสำเร็จการศึกษา
+                        </p>
+
+                        <h2>กยศ. คืออะไร และมีบทบาทอย่างไรต่อนักศึกษา?</h2>
+                        <p>
+                            กยศ. มีวัตถุประสงค์เพื่อลดความเหลื่อมล้ำและขยายโอกาสทางการศึกษาในระดับอุดมศึกษา นักศึกษาหลักสูตรวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ ในพระบรมราชูปถัมภ์ ทั้งผู้กู้รายเก่าและผู้กู้รายใหม่ สามารถยื่นความประสงค์ขอกู้ยืมเงินค่าเล่าเรียน (ค่าเทอม) และค่าครองชีพรายเดือนได้ตามระเบียบและคุณสมบัติที่กองทุนฯ กำหนด
+                        </p>
+
+                        <figure class="my-4 text-center">
+                            <img alt="กองทุนเงินให้กู้ยืมเพื่อการศึกษา กยศ." class="img-fluid rounded shadow-sm" src="https://cdn-images-1.medium.com/max/1000/0*tEJ5u1RV24-SaJNW.jpg" />
+                            <figcaption class="text-muted mt-2 small"><i class="fa fa-info-circle"></i> สิทธิประโยชน์และโอกาสทางการศึกษากับกองทุน กยศ.</figcaption>
+                        </figure>
+
+                        <h2>สิทธิประโยชน์ที่ผู้กู้ยืมจะได้รับ</h2>
+                        <div class="row my-3">
+                            <div class="col-md-6 mb-3">
+                                <div class="card h-100 border-primary">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-primary"><i class="fa fa-percent"></i> 1. อัตราดอกเบี้ยต่ำมาก</h5>
+                                        <p class="card-text text-muted">
+                                            ดอกเบี้ยเงินกู้ของ กยศ. มีอัตราที่ต่ำกว่าสถาบันการเงินพาณิชย์ทั่วไปอย่างมาก และมีระยะเวลาปลอดหนี้/ปลอดดอกเบี้ยในช่วงระหว่างที่ยังศึกษาอยู่
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="card h-100 border-success">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-success"><i class="fa fa-calendar-check-o"></i> 2. การผ่อนชำระที่ยืดหยุ่น</h5>
+                                        <p class="card-text text-muted">
+                                            เริ่มชำระคืนหลังจากสำเร็จการศึกษาหรือสิ้นสุดสถานภาพนักศึกษาแล้ว 2 ปี โดยมีตารางผ่อนชำระระยะยาวสูงสุดถึง 15 ปี ตามสภาพคล่องและรายได้
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="card h-100 border-info">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-info"><i class="fa fa-money"></i> 3. ครอบคลุมทั้งค่าเทอมและค่าครองชีพ</h5>
+                                        <p class="card-text text-muted">
+                                            สามารถเลือกกู้เฉพาะค่าเล่าเรียน หรือกู้รวมค่าครองชีพรายเดือนเพื่อใช้จ่ายในชีวิตประจำวันระหว่างศึกษาได้ตามเกณฑ์รายได้ครอบครัว
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="card h-100 border-warning">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-warning"><i class="fa fa-file-text-o"></i> 4. สิทธิประโยชน์ทางภาษี</h5>
+                                        <p class="card-text text-muted">
+                                            ดอกเบี้ยเงินกู้ยืมเพื่อการศึกษาสามารถนำไปใช้หักลดหย่อนภาษีเงินได้บุคคลธรรมดาตามกฎหมายที่เกี่ยวข้องได้
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h2>ข้อควรคำนึงและการวางแผนทางการเงิน</h2>
+                        <ul>
+                            <li><strong>การวางแผนชำระคืน:</strong> แม้ว่า กยศ. จะมีอัตราดอกเบี้ยต่ำ แต่เงินกู้ยืมเป็นภาระผูกพันทางการเงินที่ต้องวางแผนบริหารจัดการหลังจากสำเร็จการศึกษาเพื่อรักษาประวัติทางการเงินที่ดี</li>
+                            <li><strong>การรักษาสถานะผู้กู้:</strong> ผู้กู้ต้องทำจิตอาสาบำเพ็ญประโยชน์ตามชั่วโมงที่กองทุนกำหนดในแต่ละปีการศึกษา และรายงานผลการเรียนอย่างต่อเนื่อง</li>
+                            <li><strong>การจัดส่งเอกสารตรงเวลา:</strong> ต้องติดตามกำหนดการยื่นกู้และลงนามสัญญากู้ยืมในระบบ DSL (Digital Student Loan Fund System) ให้ตรงตามรอบที่มหาวิทยาลัยกำหนด</li>
+                        </ul>
+
+                        <figure class="my-4 text-center">
+                            <img alt="บรรยากาศการเรียนและชีวิตนักศึกษา มรภ.วไลยอลงกรณ์" class="img-fluid rounded shadow-sm" src="https://cdn-images-1.medium.com/max/911/0*xmJE04D68sNyEh76.jpg" />
+                            <figcaption class="text-muted mt-2 small"><i class="fa fa-info-circle"></i> มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ ในพระบรมราชูปถัมภ์ พร้อมสนับสนุนทุกโอกาสทางการศึกษา</figcaption>
+                        </figure>
+
+                        <h2>ขั้นตอนการยื่นกู้ กยศ. สำหรับนักศึกษา มรภ.วไลยอลงกรณ์</h2>
+                        <ol>
+                            <li>ดาวน์โหลดแอปพลิเคชัน <strong>กยศ. Connect</strong> หรือเข้าสู่ระบบทางเว็บไซต์กองทุนฯ ผ่านระบบ <strong>DSL</strong></li>
+                            <li>ยื่นคำขอกู้ยืมเงินผ่านระบบ พร้อมแนบเอกสารรับรองรายได้ครอบครัวและหลักฐานที่เกี่ยวข้อง</li>
+                            <li>ติดตามประกาศรายชื่อและกำหนดการจากงานกองทุนกู้ยืมเพื่อการศึกษาของมหาวิทยาลัย</li>
+                            <li>จัดทำสัญญากู้ยืมเงินและแบบยืนยันการเบิกเงินกู้ยืมในแต่ละภาคการศึกษา</li>
+                            <li>มหาวิทยาลัยดำเนินการตรวจสอบเอกสารและส่งต่อกองทุน กยศ. เพื่ออนุมัติและโอนเงินค่าเล่าเรียนเข้าบัญชีมหาวิทยาลัยโดยตรง</li>
+                        </ol>
+
+                        <div class="alert alert-info mt-4">
+                            <h5><i class="fa fa-phone-square"></i> ช่องทางติดต่อสอบถามข้อมูล กยศ. มรภ.วไลยอลงกรณ์</h5>
+                            <p class="mb-1"><strong>Facebook Page:</strong> <a href="https://www.facebook.com/StudentloanVRU" target="_blank" rel="noopener">กองทุนกู้ยืมเพื่อการศึกษา มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ (StudentloanVRU)</a></p>
+                            <p class="mb-2"><strong>ฝ่ายทุนการศึกษา กองพัฒนานักศึกษา:</strong> มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ ในพระบรมราชูปถัมภ์</p>
+                            <a href="../admission.php" class="btn btn-primary btn-sm"><i class="fa fa-graduation-cap mr-1"></i> ดูรายละเอียดการรับสมัครนักศึกษาใหม่</a>
+                        </div>
+                    </article>
+
+                    <!-- Article Social Share & Author Card -->
+                    <?php include(__DIR__ . "/components/article-footer.php"); ?>
+
+                    <!-- Related Articles -->
+                    <?php include(__DIR__ . "/components/article-related.php"); ?>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer & Scripts -->
+    <?php include(__DIR__ . "/../layouts/footer-content.php"); ?>
+    <?php include(__DIR__ . "/../layouts/scripts.php"); ?>
+    <?php include(__DIR__ . "/components/article-scripts.php"); ?>
+</body>
+
+</html>
