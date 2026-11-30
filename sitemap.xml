@@ -2,25 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://cs.vru.ac.th/</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.00</priority>
     </url>
     <url>
         <loc>https://cs.vru.ac.th/index.php</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.00</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/tcas.php</loc>
-        <lastmod>2026-11-25</lastmod>
-        <changefreq>weekly</changefreq>
+        <loc>https://cs.vru.ac.th/Description.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
         <priority>0.90</priority>
     </url>
     <url>
         <loc>https://cs.vru.ac.th/admission.php</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/content/index.php</loc>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.90</priority>
     </url>
@@ -31,50 +37,98 @@
         <priority>0.90</priority>
     </url>
     <url>
+        <loc>https://cs.vru.ac.th/tcas.php</loc>
+        <lastmod>2026-11-25</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/contact.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/content/career-opportunities-computer-science.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/content/course-credit-transfer-guide.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/content/pre-degree-credit-bank-project.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/content/student-loan-fund-student-guide.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/content/weekday-vs-weekend-computer-science-comparison.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/course-descriptions.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
         <loc>https://cs.vru.ac.th/publication-dashboard.php</loc>
         <lastmod>2026-11-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/teacher.php</loc>
-        <lastmod>2026-11-25</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.85</priority>
-    </url>
-    <url>
         <loc>https://cs.vru.ac.th/structure.php</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/contact.php</loc>
-        <lastmod>2026-11-25</lastmod>
+        <loc>https://cs.vru.ac.th/teacher.php</loc>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/identity.php</loc>
-        <lastmod>2026-11-25</lastmod>
+        <loc>https://cs.vru.ac.th/Management.php</loc>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
         <loc>https://cs.vru.ac.th/history.php</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/student-guide.php</loc>
-        <lastmod>2026-11-25</lastmod>
+        <loc>https://cs.vru.ac.th/identity.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/Training.php</loc>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/project-guide.php</loc>
-        <lastmod>2026-11-25</lastmod>
+        <loc>https://cs.vru.ac.th/content/mon-culture-tradition-luknu-racing.php</loc>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
     </url>
@@ -91,10 +145,28 @@
         <priority>0.75</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/roomtable.php</loc>
+        <loc>https://cs.vru.ac.th/project-guide.php</loc>
         <lastmod>2026-11-25</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.70</priority>
+        <priority>0.75</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/publication-form.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.75</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/staff-forms.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.75</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/student-guide.php</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.75</priority>
     </url>
     <url>
         <loc>https://cs.vru.ac.th/equipment.php</loc>
@@ -109,7 +181,7 @@
         <priority>0.70</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/short-courses.php</loc>
+        <loc>https://cs.vru.ac.th/roomtable.php</loc>
         <lastmod>2026-11-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
@@ -121,14 +193,14 @@
         <priority>0.70</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/sci-mbti-result.php</loc>
+        <loc>https://cs.vru.ac.th/short-courses.php</loc>
         <lastmod>2026-11-25</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.60</priority>
+        <priority>0.70</priority>
     </url>
     <url>
         <loc>https://cs.vru.ac.th/support.php</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
@@ -139,10 +211,10 @@
         <priority>0.70</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/structure-60.php</loc>
+        <loc>https://cs.vru.ac.th/activities.php</loc>
         <lastmod>2026-11-25</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.60</priority>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
     </url>
     <url>
         <loc>https://cs.vru.ac.th/structure-65.php</loc>
@@ -157,40 +229,10 @@
         <priority>0.65</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/activities.php</loc>
-        <lastmod>2026-11-25</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.65</priority>
-    </url>
-    <url>
-        <loc>https://cs.vru.ac.th/activities-63.php</loc>
+        <loc>https://cs.vru.ac.th/feedback.php</loc>
         <lastmod>2026-11-25</lastmod>
         <changefreq>yearly</changefreq>
-        <priority>0.55</priority>
-    </url>
-    <url>
-        <loc>https://cs.vru.ac.th/activities-62.php</loc>
-        <lastmod>2026-11-25</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.55</priority>
-    </url>
-    <url>
-        <loc>https://cs.vru.ac.th/activities-61.php</loc>
-        <lastmod>2026-11-25</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.55</priority>
-    </url>
-    <url>
-        <loc>https://cs.vru.ac.th/activities-60.php</loc>
-        <lastmod>2026-11-25</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.55</priority>
-    </url>
-    <url>
-        <loc>https://cs.vru.ac.th/activities-59.php</loc>
-        <lastmod>2026-11-25</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.50</priority>
+        <priority>0.60</priority>
     </url>
     <url>
         <loc>https://cs.vru.ac.th/philosophy.php</loc>
@@ -205,22 +247,52 @@
         <priority>0.60</priority>
     </url>
     <url>
+        <loc>https://cs.vru.ac.th/publication.php</loc>
+        <lastmod>2026-11-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.60</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/sci-mbti-result.php</loc>
+        <lastmod>2026-11-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.60</priority>
+    </url>
+    <url>
         <loc>https://cs.vru.ac.th/stakeholder.php</loc>
         <lastmod>2026-11-25</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.60</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/feedback.php</loc>
+        <loc>https://cs.vru.ac.th/structure-60.php</loc>
         <lastmod>2026-11-25</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.60</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/cookies-policy.php</loc>
+        <loc>https://cs.vru.ac.th/activities-60.php</loc>
         <lastmod>2026-11-25</lastmod>
         <changefreq>yearly</changefreq>
-        <priority>0.50</priority>
+        <priority>0.55</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/activities-61.php</loc>
+        <lastmod>2026-11-25</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.55</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/activities-62.php</loc>
+        <lastmod>2026-11-25</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.55</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/activities-63.php</loc>
+        <lastmod>2026-11-25</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.55</priority>
     </url>
     <url>
         <loc>https://cs.vru.ac.th/reactnative.php</loc>
@@ -229,10 +301,16 @@
         <priority>0.55</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/publication.php</loc>
+        <loc>https://cs.vru.ac.th/activities-59.php</loc>
         <lastmod>2026-11-25</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.60</priority>
+        <changefreq>yearly</changefreq>
+        <priority>0.50</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/cookies-policy.php</loc>
+        <lastmod>2026-11-25</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.50</priority>
     </url>
     <url>
         <loc>https://cs.vru.ac.th/uploads/01-19/27-1-19.pdf</loc>
