@@ -156,3 +156,10 @@ $og_image = "images/logo.png"; // รูปภาพแสดงเวลาแ�
 * **[mka2-70/stakeholder.md](file:///e:/chavalit/php/cs/mka2-70/stakeholder.md)**: สรุปผลรายงานการศึกษาความต้องการของผู้มีส่วนได้เสีย (Stakeholders) ทั้งภายนอกและภายใน และการประชุมวิพากษ์หลักสูตร
 * **[mka2-70/learning_outcomes.md](file:///e:/chavalit/php/cs/mka2-70/learning_outcomes.md)**: สรุปรายละเอียดของผลลัพธ์การเรียนรู้ระดับหลักสูตร (PLOs) จำแนกตามองค์ประกอบย่อย (KSECs) และเกณฑ์การพัฒนาสมรรถนะจำแนกตามชั้นปี (ปีที่ 1–4)
 * **[mka2-70/curriculum_mapping.md](file:///e:/chavalit/php/cs/mka2-70/curriculum_mapping.md)**: ตารางวิเคราะห์ความสอดคล้องระหว่างผลลัพธ์การเรียนรู้ของหลักสูตร (PLOs) ตามองค์ประกอบ KSEC กับความต้องการของตลาดแรงงานและผู้มีส่วนได้เสีย
+
+---
+
+## 🚀 7. เอกสารและระบบจัดการคอนเทนต์ (Content Strategy & Roadmap)
+
+* **[CONTENT-ROADMAP.md](CONTENT-ROADMAP.md)**: ตารางแผนพัฒนาคอนเทนต์ฉบับสมบูรณ์ (คลังบทความที่เผยแพร่แล้ว, แผนงานบทความใหม่ในอนาคต, ปฏิทินรับสมัคร TCAS และเช็กลิสต์การผลิตบทความ)
+* **[CONTENT-IMPROVEMENT-PLAN.md](CONTENT-IMPROVEMENT-PLAN.md)**: แผนการปฏิรูประบบบทความและสถาปัตยกรรมทางเทคนิคฉบับเจาะลึก

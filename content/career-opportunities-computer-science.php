@@ -65,65 +65,272 @@ $root_path       = "../";
                     <!-- Article Body Content -->
                     <article class="article-body">
                         <p class="lead font-weight-normal text-secondary">
-                            ในยุคที่เทคโนโลยีดิจิทัล ปัญญาประดิษฐ์ (AI) และระบบคลาวด์เข้ามามีบทบาทขับเคลื่อนทุกภาคส่วนของสังคม สายงานด้าน <strong>วิทยาการคอมพิวเตอร์ (Computer Science)</strong> จึงเป็นหนึ่งในสาขาวิชาชีพที่มีอัตราความต้องการของตลาดแรงงานสูงเป็นอันดับต้นๆ และมีค่าตอบแทนที่ก้าวกระโดด บทความนี้จะพามาเจาะลึก 10 เส้นทางอาชีพหลักที่ผู้สำเร็จการศึกษาสามารถประกอบอาชีพได้จริง
+                            ในยุคที่เทคโนโลยีดิจิทัล ปัญญาประดิษฐ์ (AI) และระบบคลาวด์เข้ามามีบทบาทขับเคลื่อนทุกมิติของสังคม <strong>หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ ในพระบรมราชูปถัมภ์ (หลักสูตรปรับปรุง พ.ศ. 2570 อ้างอิงตามเกณฑ์ มคอ. 2)</strong> ได้ออกแบบโครงสร้างรายวิชาและสมรรถนะของบัณฑิต (PLOs) ให้สอดรับกับความต้องการจริงของตลาดแรงงานยุค AI-Driven โดยกำหนด <strong>6 สายอาชีพเป้าหมายหลัก</strong> เพื่อสร้างความมั่นใจให้แก่นักศึกษาและผู้ปกครอง พร้อมของแถมแนวทางการเตรียมตัวและตารางทักษะท้ายบทความ
                         </p>
 
-                        <h2>1. นักเขียนโปรแกรม / นักพัฒนาซอฟต์แวร์ (Programmer / Software Developer)</h2>
-                        <p>
-                            ผู้รับผิดชอบการออกแบบและเขียนโค้ดเพื่อสร้างโปรแกรมคอมพิวเตอร์ ระบบสารสนเทศสำหรับองค์กร หรือแอปพลิเคชันต่างๆ สามารถเชี่ยวชาญได้หลากหลายด้าน เช่น <strong>Frontend Developer</strong> (พัฒนาหน้าตากราฟิกและประสบการณ์ผู้ใช้), <strong>Backend Developer</strong> (พัฒนาระบบหลังบ้าน ฐานข้อมูล และ API) ตลอดจน <strong>Full-Stack Developer</strong> ที่เข้าใจการทำงานครบทุกเลเยอร์ของระบบ
-                        </p>
+                        <h2>6 สายอาชีพเป้าหมายหลักตาม มคอ. 2 (พ.ศ. 2570)</h2>
 
-                        <h2>2. นักวิทยาการคอมพิวเตอร์ / นักวิจัยด้านคอมพิวเตอร์ (Computer Scientist)</h2>
-                        <p>
-                            ผู้เชี่ยวชาญด้านรากฐานทฤษฎีการคำนวณและขั้นตอนวิธี (Algorithms) ศึกษาว่าระบบคอมพิวเตอร์จัดเก็บและประมวลผลข้อมูลอย่างมีประสิทธิภาพสูงสุดได้อย่างไร ทำงานวิจัยด้านปัญญาประดิษฐ์ การประมวลผลภาษาธรรมชาติ (NLP) วิทยาการคำนวณ และการพัฒนาระบบซอฟต์แวร์ที่ซับซ้อนสูง
-                        </p>
-
-                        <h2>3. นักวิเคราะห์และออกแบบระบบงาน (System Analyst - SA)</h2>
-                        <p>
-                            ทำหน้าที่เป็นสะพานเชื่อมระหว่าง "โจทย์ทางธุรกิจขององค์กร" กับ "ทีมเทคนิค" โดยศึกษาปัญหา รวบรวมความต้องการของระบบ ออกแบบสถาปัตยกรรมกระบวนการทำงาน กำหนดคุณสมบัติของซอฟต์แวร์และฮาร์ดแวร์ วิเคราะห์ความคุ้มค่าของการลงทุน เพื่อให้ระบบสารสนเทศใหม่ช่วยเพิ่มประสิทธิภาพทางธุรกิจได้สูงสุด
-                        </p>
-
-                        <h2>4. ผู้บริหารโครงการซอฟต์แวร์ (Software Project Manager)</h2>
-                        <p>
-                            ผู้นำที่มีหน้าที่บริหารจัดการโครงการพัฒนาระบบซอฟต์แวร์ ตั้งแต่การวางแผน ขอบเขตงาน (Scope) กำหนดการส่งมอบ ทรัพยากรบุคคล ตลอดจนงบประมาณ โดยประยุกต์ใช้ระเบียบวิธีสมัยใหม่ เช่น Agile, Scrum เพื่อให้โครงการสำเร็จตรงเวลาและมีคุณภาพตามมาตรฐาน
-                        </p>
-
-                        <h2>5. นักบริหารจัดการฐานข้อมูล (Database Administrator - DBA)</h2>
-                        <p>
-                            ผู้เชี่ยวชาญในการออกแบบ ดูแล ติดตั้ง และปรับแต่งประสิทธิภาพของระบบฐานข้อมูล (ทั้ง SQL เช่น MySQL, PostgreSQL และ NoSQL เช่น MongoDB) ดูแลความปลอดภัยของข้อมูล การสำรองข้อมูล (Backup & Disaster Recovery) และการทำ High Availability เพื่อให้ระบบฐานข้อมูลทำงานต่อเนื่อง 24/7
-                        </p>
-
-                        <h2>6. วิศวกรเครือข่ายและระบบ (Network & Systems Engineer)</h2>
-                        <p>
-                            ดูแลโครงสร้างพื้นฐานระบบเครือข่ายคอมพิวเตอร์ อุปกรณ์เราเตอร์ สวิตช์ ระบบเสมือนจริง (Virtualization) และบริการบนคลาวด์ เช่น AWS, Azure, Google Cloud ออกแบบระบบเครือข่ายให้มีความเสถียร รองรับปริมาณทราฟฟิกสูง และมีความปลอดภัยต่อการถูกบุกรุก
-                        </p>
-
-                        <h2>7. ผู้เชี่ยวชาญด้านความมั่นคงปลอดภัยไซเบอร์ (Cybersecurity Specialist)</h2>
-                        <p>
-                            อาชีพที่มีความต้องการสูงและมีอัตราการเติบโตอย่างรวดเร็ว ทำหน้าที่ป้องกัน ตรวจสอบ และรับมือกับภัยคุกคามทางไซเบอร์ การแฮกระบบ ช่องโหว่ความปลอดภัย ตลอดจนการบังคับใช้กฎหมายคุ้มครองข้อมูลส่วนบุคคล (PDPA) และมาตรฐาน ISO 27001
-                        </p>
-
-                        <h2>8. นักวิทยาศาสตร์ข้อมูลและนักวิเคราะห์ข้อมูล (Data Scientist & Data Analyst)</h2>
-                        <p>
-                            นำข้อมูลขนาดใหญ่ (Big Data) ขององค์กรมาทำความสะอาด วิเคราะห์ แปลงผล และสร้างแบบจำลองคาดการณ์ (Predictive Modeling) เพื่อช่วยให้ผู้บริหารตัดสินใจเชิงกลยุทธ์ได้อย่างแม่นยำ พร้อมการนำเสนอข้อมูลผ่านแดชบอร์ด (Data Visualization)
-                        </p>
-
-                        <h2>9. วิศวกรปัญญาประดิษฐ์และการเรียนรู้ของเครื่อง (AI & Machine Learning Engineer)</h2>
-                        <p>
-                            นำอัลกอริทึมทางคณิตศาสตร์และโครงข่ายประสาทเทียม (Neural Networks) มาพัฒนาโมเดล AI สำหรับแก้ปัญหาเฉพาะทาง เช่น การจำแนกภาพ (Computer Vision), การประมวลผลข้อความภาษาไทย (NLP/LLM), และระบบแนะนำอัตโนมัติ (Recommendation Systems)
-                        </p>
-
-                        <h2>10. วิศวกรประกันคุณภาพและทดสอบซอฟต์แวร์ (Software QA / Test Engineer)</h2>
-                        <p>
-                            วางแผนและดำเนินการทดสอบซอฟต์แวร์ ทั้งแบบแมนนวล (Manual Testing) และการเขียนสคริปต์ทดสอบอัตโนมัติ (Automated Testing) เพื่อค้นหาข้อผิดพลาด (Bugs) ประเมินประสิทธิภาพภายใต้การใช้งานหนัก (Stress Test) รับประกันว่าซอฟต์แวร์ที่ส่งมอบให้ผู้ใช้งานมีความถูกต้องและปลอดภัยสูงสุด
-                        </p>
-
-                        <div class="card bg-light border-0 p-4 rounded-lg my-4">
-                            <h3 class="h5 font-weight-bold text-dark mb-2"><i class="fa fa-graduation-cap text-primary mr-2"></i>โอกาสและทิศทางของหลักสูตรวิทยาการคอมพิวเตอร์ วไลยอลงกรณ์</h3>
-                            <p class="mb-0 text-secondary" style="line-height: 1.7;">
-                                หลักสูตรวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์และเทคโนโลยี มรภ.วไลยอลงกรณ์ฯ ได้ออกแบบโครงสร้างรายวิชาให้สอดรับกับความต้องการของตลาดงานยุคใหม่ ทั้งการเรียนการสอนด้าน Web & Cloud Architecture, Full-stack Software Development, Data Science & AI พร้อมเครือข่ายพันธมิตรสหกิจศึกษาและฝึกงานในองค์กรเทคโนโลยีชั้นนำ ช่วยให้นักศึกษามีความพร้อมเข้าสู่สายงานได้ทันทีหลังสำเร็จการศึกษา
-                            </p>
+                        <!-- 1. Software Developer -->
+                        <div class="card mb-4 border-primary shadow-sm">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap">
+                                    <h3 class="h5 font-weight-bold text-primary mb-0">
+                                        <i class="fa fa-code mr-2"></i>1. นักพัฒนาซอฟต์แวร์ (Software Developer / Software Engineer)
+                                    </h3>
+                                    <span class="badge badge-primary px-3 py-1 font-weight-normal mt-1 mt-md-0">เงินเดือนเริ่มต้น: ~25,000 - 45,000+ บาท</span>
+                                </div>
+                                <p class="text-secondary small mb-2">
+                                    ผู้รับผิดชอบการออกแบบ พัฒนา และทดสอบโปรแกรมประยุกต์ ครอบคลุมทั้งเว็บแอปพลิเคชัน (Frontend & Backend), โมบายแอปพลิเคชัน (iOS/Android), และระบบงานองค์กร (Enterprise Systems) ด้วยสถาปัตยกรรมสมัยใหม่
+                                </p>
+                                <div class="bg-light p-3 rounded small mb-2">
+                                    <strong><i class="fa fa-wrench text-secondary mr-1"></i> Tech Stack & ทักษะที่ได้เรียน:</strong> Python, Java, JavaScript/TypeScript, PHP, RESTful APIs, Git Version Control, Microservices และการเขียนโปรแกรมเชิงวัตถุ (OOP)
+                                </div>
+                                <div class="small text-muted">
+                                    <strong><i class="fa fa-book text-secondary mr-1"></i> รายวิชาเด่นในหลักสูตร:</strong> การเขียนโปรแกรมคอมพิวเตอร์, การพัฒนาโปรแกรมประยุกต์บนเว็บสำหรับองค์กร, การพัฒนาแอปพลิเคชันบนอุปกรณ์เคลื่อนที่
+                                </div>
+                            </div>
                         </div>
+
+                        <!-- 2. AI Engineer -->
+                        <div class="card mb-4 border-success shadow-sm">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap">
+                                    <h3 class="h5 font-weight-bold text-success mb-0">
+                                        <i class="fa fa-cogs mr-2"></i>2. วิศวกรปัญญาประดิษฐ์และข้อมูล (AI Engineer & Data Scientist)
+                                    </h3>
+                                    <span class="badge badge-success px-3 py-1 font-weight-normal mt-1 mt-md-0"><i class="fa fa-star text-warning mr-1"></i>อาชีพใหม่ตามเกณฑ์ 2570 | เริ่มต้น: ~30,000 - 55,000+ บาท</span>
+                                </div>
+                                <p class="text-secondary small mb-2">
+                                    ผู้ออกแบบ สร้าง และปรับแต่งโมเดลการเรียนรู้ของเครื่อง (Machine Learning), การประมวลผลภาษาธรรมชาติ (NLP), แบบจำลองภาษาขนาดใหญ่ (LLMs / Generative AI) ตลอดจนการทำ Data Pipeline และการวิเคราะห์ข้อมูลขนาดใหญ่ (Big Data) เพื่อสร้างการคาดการณ์เชิงธุรกิจ
+                                </p>
+                                <div class="bg-light p-3 rounded small mb-2">
+                                    <strong><i class="fa fa-wrench text-secondary mr-1"></i> Tech Stack & ทักษะที่ได้เรียน:</strong> Python, TensorFlow, PyTorch, Pandas, Scikit-learn, SQL & NoSQL, Big Data Analytics, และหลักจริยธรรมในการใช้งานปัญญาประดิษฐ์ (AI Ethics)
+                                </div>
+                                <div class="small text-muted">
+                                    <strong><i class="fa fa-book text-secondary mr-1"></i> รายวิชาเด่นในหลักสูตร:</strong> ปัญญาประดิษฐ์และการเรียนรู้ของเครื่องจักร, พื้นฐานวิทยาการข้อมูล, คณิตศาสตร์และสถิติสำหรับวิทยาการคอมพิวเตอร์
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3. Project Manager & QA -->
+                        <div class="card mb-4 border-info shadow-sm">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap">
+                                    <h3 class="h5 font-weight-bold text-info mb-0">
+                                        <i class="fa fa-tasks mr-2"></i>3. ผู้บริหารโครงการซอฟต์แวร์และประกันคุณภาพ (Project Manager / Scrum Master / QA)
+                                    </h3>
+                                    <span class="badge badge-info px-3 py-1 font-weight-normal mt-1 mt-md-0">เงินเดือนเริ่มต้น: ~28,000 - 45,000+ บาท</span>
+                                </div>
+                                <p class="text-secondary small mb-2">
+                                    ผู้นำการวางแผน ติดตาม และบริหารจัดการทีมพัฒนาซอฟต์แวร์ให้สามารถส่งมอบงานได้ตรงเวลาและงบประมาณด้วยแนวทาง Agile / Scrum พร้อมตรวจประเมินคุณภาพซอฟต์แวร์ผ่านกระบวนการ Manual และ Automated Testing
+                                </p>
+                                <div class="bg-light p-3 rounded small mb-2">
+                                    <strong><i class="fa fa-wrench text-secondary mr-1"></i> Tech Stack & ทักษะที่ได้เรียน:</strong> Agile/Scrum Framework, JIRA, การจัดการขอบเขตงานและความเสี่ยง, Automated Testing (Selenium, Postman), และการควบคุมเวอร์ชันซอฟต์แวร์
+                                </div>
+                                <div class="small text-muted">
+                                    <strong><i class="fa fa-book text-secondary mr-1"></i> รายวิชาเด่นในหลักสูตร:</strong> วิศวกรรมซอฟต์แวร์, การประกันคุณภาพและการทดสอบซอฟต์แวร์, การบริหารโครงการเทคโนโลยีสารสนเทศ
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4. System Analyst -->
+                        <div class="card mb-4 border-warning shadow-sm">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap">
+                                    <h3 class="h5 font-weight-bold text-dark mb-0">
+                                        <i class="fa fa-sitemap text-warning mr-2"></i>4. นักวิเคราะห์ระบบและสถาปัตยกรรม (System Analyst / Solution Architect)
+                                    </h3>
+                                    <span class="badge badge-warning text-dark px-3 py-1 font-weight-normal mt-1 mt-md-0">เงินเดือนเริ่มต้น: ~28,000 - 45,000+ บาท</span>
+                                </div>
+                                <p class="text-secondary small mb-2">
+                                    ทำหน้าที่เชื่อมโยงระหว่างโจทย์ความต้องการทางธุรกิจของผู้ใช้งาน (Business Needs) กับสถาปัตยกรรมระบบไอที รวบรวมข้อกำหนด (Requirements Engineering) ออกแบบฐานข้อมูล กระบวนการทำงาน และประสบการณ์ผู้ใช้ (UX/UI)
+                                </p>
+                                <div class="bg-light p-3 rounded small mb-2">
+                                    <strong><i class="fa fa-wrench text-secondary mr-1"></i> Tech Stack & ทักษะที่ได้เรียน:</strong> UML Diagram, System Architecture, Figma (UX/UI Design), Requirement Traceability, Data Modeling, และความปลอดภัยของระบบ
+                                </div>
+                                <div class="small text-muted">
+                                    <strong><i class="fa fa-book text-secondary mr-1"></i> รายวิชาเด่นในหลักสูตร:</strong> การวิเคราะห์และออกแบบระบบสารสนเทศ, การปฏิสัมพันธ์ระหว่างมนุษย์และคอมพิวเตอร์ (HCI), ระบบจัดการฐานข้อมูล
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5. Network, Cloud & DevOps -->
+                        <div class="card mb-4 border-secondary shadow-sm">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap">
+                                    <h3 class="h5 font-weight-bold text-dark mb-0">
+                                        <i class="fa fa-cloud text-secondary mr-2"></i>5. ผู้ดูแลระบบเครือข่าย คลาวด์ และความมั่นคงปลอดภัย (Network, Cloud & DevOps)
+                                    </h3>
+                                    <span class="badge badge-secondary px-3 py-1 font-weight-normal mt-1 mt-md-0">เงินเดือนเริ่มต้น: ~26,000 - 45,000+ บาท</span>
+                                </div>
+                                <p class="text-secondary small mb-2">
+                                    ผู้รับผิดชอบโครงสร้างพื้นฐานระบบเครือข่าย เซิร์ฟเวอร์ ระบบคลาวด์สาธารณะ และการปกป้องระบบจากภัยคุกคามทางไซเบอร์ พร้อมทั้งติดตั้งกระบวนการส่งมอบซอฟต์แวร์อัตโนมัติ (CI/CD) ให้ระบบทำงานเสถียร 24/7
+                                </p>
+                                <div class="bg-light p-3 rounded small mb-2">
+                                    <strong><i class="fa fa-wrench text-secondary mr-1"></i> Tech Stack & ทักษะที่ได้เรียน:</strong> Linux/Windows Server, Cisco Routing & Switching, Docker Container, Cloud (AWS, GCP), Firewall, และหลักการ Cybersecurity
+                                </div>
+                                <div class="small text-muted">
+                                    <strong><i class="fa fa-book text-secondary mr-1"></i> รายวิชาเด่นในหลักสูตร:</strong> ระบบการสื่อสารข้อมูลและเครือข่ายคอมพิวเตอร์, การประมวลผลบนคลาวด์, ความมั่นคงของระบบเครือข่ายและสารสนเทศ
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 6. Computer Technical Officer -->
+                        <div class="card mb-4 border-dark shadow-sm">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap">
+                                    <h3 class="h5 font-weight-bold text-dark mb-0">
+                                        <i class="fa fa-desktop text-dark mr-2"></i>6. นักวิชาการคอมพิวเตอร์และผู้เชี่ยวชาญไอทีองค์กร (Computer Technical Officer / IT Support)
+                                    </h3>
+                                    <span class="badge badge-dark px-3 py-1 font-weight-normal mt-1 mt-md-0">เงินเดือนเริ่มต้น: ~18,000 - 30,000+ บาท</span>
+                                </div>
+                                <p class="text-secondary small mb-2">
+                                    บุคลากรสายวิชาชีพคอมพิวเตอร์ทั้งในหน่วยงานภาครัฐ รัฐวิสาหกิจ สถาบันการศึกษา และบริษัทเอกชน รับผิดชอบการบริหารจัดการระบบสารสนเทศโดยรวม การดูแลฐานข้อมูล การพัฒนาระบบสนับสนุนองค์กร และการประยุกต์ใช้ดิจิทัล
+                                </p>
+                                <div class="bg-light p-3 rounded small mb-2">
+                                    <strong><i class="fa fa-wrench text-secondary mr-1"></i> Tech Stack & ทักษะที่ได้เรียน:</strong> IT Governance, การบำรุงรักษาระบบคอมพิวเตอร์และเครือข่าย, การจัดทำระบบสารสนเทศเพื่อการตัดสินใจ (MIS), จรรยาบรรณวิชาชีพ
+                                </div>
+                                <div class="small text-muted">
+                                    <strong><i class="fa fa-book text-secondary mr-1"></i> รายวิชาเด่นในหลักสูตร:</strong> สถาปัตยกรรมและระบบปฏิบัติการคอมพิวเตอร์, กฎหมายดิจิทัลและจริยธรรมคอมพิวเตอร์, สัมมนาทางวิทยาการคอมพิวเตอร์
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ==============================================
+                             BONUS SECTION 1: SKILL MAPPING MATRIX
+                        ============================================== -->
+                        <div class="mt-5 pt-3 border-top">
+                            <span class="badge badge-danger px-3 py-1 font-weight-bold mb-2" style="border-radius: 20px;">
+                                <i class="fa fa-gift mr-1"></i> ของแถมตอนท้าย 1
+                            </span>
+                            <h2>ตารางเชื่อมโยงทักษะบัณฑิตกับสายอาชีพ (Skill Mapping Matrix ตาม มคอ. 2)</h2>
+                            <p class="text-secondary">
+                                เอกสาร มคอ. 2 หมวดที่ 2 (ข้อ 1.5) ได้กำหนดความเชื่อมโยงระหว่างผลลัพธ์การเรียนรู้ (PLOs) และทักษะที่นักศึกษาจะได้รับเพื่อประกอบวิชาชีพไว้อย่างเป็นรูปธรรม:
+                            </p>
+
+                            <div class="table-responsive my-3">
+                                <table class="table table-bordered table-hover">
+                                    <thead class="thead-dark text-center">
+                                        <tr>
+                                            <th style="width: 25%;">สายอาชีพเป้าหมาย</th>
+                                            <th style="width: 35%;">ทักษะทั่วไป (General Skills)</th>
+                                            <th style="width: 40%;">ทักษะเฉพาะทางวิชาชีพ (Technical Skills)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="font-weight-bold text-primary">1. นักพัฒนาซอฟต์แวร์</td>
+                                            <td>• การคิดเชิงตรรกะ (Logical Thinking)<br>• การสื่อสารและการทำงานเป็นทีม<br>• ทักษะการเรียนรู้เทคโนโลยีใหม่ด้วยตนเอง</td>
+                                            <td>• ภาษาโปรแกรม: Python, Java, JS, PHP<br>• การออกแบบฐานข้อมูล SQL & NoSQL<br>• Full-Stack Web & Mobile Application<br>• Git Version Control และ RESTful APIs</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-weight-bold text-success">2. วิศวกรปัญญาประดิษฐ์</td>
+                                            <td>• การคิดเชิงวิเคราะห์และการตั้งสมมติฐาน<br>• การแก้ปัญหาเชิงคำนวณที่ซับซ้อน<br>• จริยธรรมในการใช้งานปัญญาประดิษฐ์</td>
+                                            <td>• พื้นฐานคณิตศาสตร์และสถิติประยุกต์<br>• การสร้างโมเดล Machine / Deep Learning<br>• Big Data Analytics & Data Pipeline<br>• การนำ Generative AI ไปประยุกต์ในธุรกิจ</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-weight-bold text-info">3. ผู้บริหารโครงการ & QA</td>
+                                            <td>• ภาวะผู้นำและการตัดสินใจ<br>• การบริหารเวลาและการจัดลำดับความสำคัญ<br>• การเจรจาต่อรองและการสื่อสารข้ามสายงาน</td>
+                                            <td>• Agile / Scrum Project Management<br>• การประเมินความเสี่ยงและทรัพยากร<br>• Manual & Automated Software Testing<br>• การประกันคุณภาพตามมาตรฐานสากล</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-weight-bold text-warning">4. นักวิเคราะห์ระบบ</td>
+                                            <td>• การคิดเชิงระบบ (Systems Thinking)<br>• การสัมภาษณ์และจับประเด็นผู้ใช้งาน<br>• การนำเสนอและบริหารความขัดแย้ง</td>
+                                            <td>• UML & System Architecture Design<br>• Requirements Engineering (SRS)<br>• UX/UI Prototyping ด้วย Figma<br>• การออกแบบระบบความปลอดภัยสารสนเทศ</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-weight-bold text-secondary">5. ผู้ดูแลระบบเครือข่าย & คลาวด์</td>
+                                            <td>• การแก้ไขปัญหาเฉพาะหน้าในภาวะวิกฤต<br>• การบริการช่วยเหลือผู้ใช้งาน (Helpdesk)<br>• ความละเอียดรอบคอบด้านความปลอดภัย</td>
+                                            <td>• Cisco Routing, Switching, VLAN<br>• การดูแลระบบเซิร์ฟเวอร์ Linux / Windows<br>• Cloud Computing (AWS/GCP) & Docker<br>• การป้องกันและตรวจจับภัยคุกคามไซเบอร์</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-weight-bold text-dark">6. นักวิชาการคอมพิวเตอร์</td>
+                                            <td>• การอธิบายเรื่องเทคนิคให้เข้าใจง่าย<br>• การบริการด้วยใจ (Service Mind)<br>• มารยาทและจรรยาบรรณวิชาชีพไอที</td>
+                                            <td>• การดูแลบำรุงรักษาฮาร์ดแวร์และเครือข่าย<br>• การพัฒนาและดูแลระบบเว็บไซต์องค์กร<br>• การบริหารฐานข้อมูลและแผนสำรองกู้คืน<br>• การนำเครื่องมือดิจิทัลและ AI ช่วยงานองค์กร</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- ==============================================
+                             BONUS SECTION 2: MOU PARTNERSHIP
+                        ============================================== -->
+                        <div class="mt-4 pt-3 border-top">
+                            <span class="badge badge-success px-3 py-1 font-weight-bold mb-2" style="border-radius: 20px;">
+                                <i class="fa fa-gift mr-1"></i> ของแถมตอนท้าย 2
+                            </span>
+                            <h2>พันธมิตรวิชาชีพ: บันทึกความร่วมมือ (MOU) สมาคมโปรแกรมเมอร์ไทย</h2>
+                            <p class="text-secondary">
+                                จุดเด่นสำคัญที่ระบุไว้ใน มคอ. 2 (ภาคผนวก ฌ) คือความร่วมมือทางวิชาการอย่างเป็นทางการระหว่าง <strong>คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ ในพระบรมราชูปถัมภ์</strong> กับ <strong>สมาคมโปรแกรมเมอร์ไทย (Thai Programmer Association)</strong>
+                            </p>
+                            
+                            <div class="row my-3">
+                                <div class="col-md-4 mb-3">
+                                    <div class="p-3 bg-light rounded text-center h-100 border">
+                                        <i class="fa fa-handshake-o fa-2x text-primary mb-2"></i>
+                                        <h4 class="h6 font-weight-bold text-dark">สหกิจศึกษาและฝึกงาน</h4>
+                                        <p class="small text-muted mb-0">ส่งเสริมนักศึกษาเข้าฝึกงานในบริษัทซอฟต์แวร์ชั้นนำที่เป็นสมาชิกของสมาคมโปรแกรมเมอร์ไทย</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <div class="p-3 bg-light rounded text-center h-100 border">
+                                        <i class="fa fa-users fa-2x text-success mb-2"></i>
+                                        <h4 class="h6 font-weight-bold text-dark">วิทยากรและโค้ชมืออาชีพ</h4>
+                                        <p class="small text-muted mb-0">ผู้เชี่ยวชาญจากภาคอุตสาหกรรมร่วมบรรยายพิเศษและเป็นที่ปรึกษาโครงงานนวัตกรรมของนักศึกษา</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <div class="p-3 bg-light rounded text-center h-100 border">
+                                        <i class="fa fa-certificate fa-2x text-warning mb-2"></i>
+                                        <h4 class="h6 font-weight-bold text-dark">มาตรฐานวิชาชีพไอที</h4>
+                                        <p class="small text-muted mb-0">พัฒนาหลักสูตรและการวัดผลทักษะให้ตรงตามมาตรฐานสมรรถนะอาชีพด้านซอฟต์แวร์ของประเทศ</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ==============================================
+                             BONUS SECTION 3: READINESS CHECKLIST
+                        ============================================== -->
+                        <div class="mt-4 pt-3 border-top">
+                            <span class="badge badge-warning text-dark px-3 py-1 font-weight-bold mb-2" style="border-radius: 20px;">
+                                <i class="fa fa-gift mr-1"></i> ของแถมตอนท้าย 3
+                            </span>
+                            <h2>เช็กลิสต์เตรียมความพร้อมก่อนเข้าเรียน (Freshman Readiness Guide)</h2>
+                            <p class="text-secondary">
+                                สำหรับน้องๆ นักเรียน ม.6, ปวช., หรือผู้ที่จบ ปวส. ที่สนใจก้าวเข้าสู่วงการคอมพิวเตอร์ สามารถเตรียมตัวง่ายๆ ได้ตั้งแต่วันนี้:
+                            </p>
+                            <ol class="text-secondary pl-3">
+                                <li><strong>ฝึกคิดเชิงตรรกะ (Logical Thinking):</strong> ลองฝึกแก้ปัญหาปริศนา หรือเขียนโค้ดเบื้องต้นผ่านเว็บอย่าง Codecademy, LeetCode (โจทย์ Easy) หรือ Scratch</li>
+                                <li><strong>ภาษาอังกฤษสำหรับสายเทค:</strong> สายคอมพิวเตอร์เอกสารทางการและ Documentation สำคัญๆ เป็นภาษาอังกฤษ การคุ้นเคยกับคำศัพท์เฉพาะทางจะช่วยให้เรียนรู้ได้เร็วกว่าคนอื่นเป็นเท่าตัว</li>
+                                <li><strong>ติดตั้งเครื่องมือคู่ใจ:</strong> ดาวน์โหลดโปรแกรมแก้ไขโค้ดฟรีอย่าง <strong>VS Code</strong> และเริ่มทดลองเขียนโปรแกรมภาษาแรก เช่น <strong>Python</strong> หรือ <strong>C</strong></li>
+                                <li><strong>เตรียมพอร์ตโฟลิโอ:</strong> รวบรวมผลงานโครงงาน, เกียรติบัตรการแข่งขัน, หรือกิจกรรมจิตอาสา เตรียมไว้สำหรับยื่นสมัครในรอบ TCAS Portfolio</li>
+                            </ol>
+                        </div>
+
+                        <!-- Call To Action Box -->
+                        <div class="card bg-light border-primary p-4 rounded-lg my-4 shadow-sm">
+                            <div class="d-flex flex-wrap justify-content-between align-items-center">
+                                <div class="mb-3 mb-md-0 col-md-8 px-0">
+                                    <h3 class="h5 font-weight-bold text-primary mb-1">
+                                        <i class="fa fa-graduation-cap mr-2"></i>สนใจศึกษาต่อหลักสูตรวิทยาการคอมพิวเตอร์ วไลยอลงกรณ์?
+                                    </h3>
+                                    <p class="mb-0 text-secondary small" style="line-height: 1.6;">
+                                        หลักสูตร วท.บ. วิทยาการคอมพิวเตอร์ (ปรับปรุง 124 หน่วยกิต) เปิดรับสมัครทั้งภาคปกติ (จันทร์-ศุกร์) และภาคพิเศษ (เสาร์-อาทิตย์) พร้อมรับโอนหน่วยกิต ปวส./ป.ตรี
+                                    </p>
+                                </div>
+                                <div class="col-md-4 text-md-right px-0">
+                                    <a href="../Description.php" class="btn btn-outline-primary btn-sm font-weight-bold mr-1 mb-1">
+                                        <i class="fa fa-info-circle mr-1"></i> รายละเอียดหลักสูตร
+                                    </a>
+                                    <a href="../admission.php" class="btn btn-primary btn-sm font-weight-bold mb-1">
+                                        <i class="fa fa-user-plus mr-1"></i> สมัครเรียนรอบ TCAS
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
                     </article>
 
                     <!-- Article Social Share & Author Card -->
