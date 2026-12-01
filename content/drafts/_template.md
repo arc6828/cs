@@ -61,3 +61,4 @@ last_updated: "2026-12-01"
 - [ ] เพิ่มรายการบทความลงใน `json/articles.json`
 - [ ] สร้างไฟล์ `content/{slug}.php` ตามรูปแบบ Component Injection
 - [ ] ทดสอบด้วย `php -l content/{slug}.php` และอัปเดต `sitemap.xml`
+- [ ] ย้ายไฟล์ร่าง `.md` นี้เข้าโฟลเดอร์ `content/drafts/published/` (และยึดไฟล์ `content/{slug}.php` เป็นตัวจริงหลักในการแก้ไขครั้งต่อไป)

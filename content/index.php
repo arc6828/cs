@@ -277,7 +277,7 @@ $selectedCategory = isset($_GET['category']) ? trim($_GET['category']) : '';
                                     <?= htmlspecialchars($rowExcerpt) ?>...
                                 </p>
                                 <div class="article-card-footer">
-                                    <span><i class="fa fa-user-circle mr-1"></i> <?= htmlspecialchars($row['creator'] ?? '') ?></span>
+                                    <span><i class="fa fa-university mr-1"></i> CS VRU</span>
                                     <span><i class="fa fa-calendar mr-1"></i> <?= format_thai_date($row['pubDate'] ?? '') ?></span>
                                 </div>
                             </div>

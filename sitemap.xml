@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://cs.vru.ac.th/</loc>
-        <lastmod>2026-11-30</lastmod>
+        <lastmod>2026-12-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.00</priority>
     </url>
     <url>
         <loc>https://cs.vru.ac.th/index.php</loc>
-        <lastmod>2026-11-30</lastmod>
+        <lastmod>2026-12-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.00</priority>
     </url>
@@ -26,7 +26,7 @@
     </url>
     <url>
         <loc>https://cs.vru.ac.th/content/index.php</loc>
-        <lastmod>2026-11-30</lastmod>
+        <lastmod>2026-12-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.90</priority>
     </url>
@@ -49,14 +49,38 @@
         <priority>0.85</priority>
     </url>
     <url>
+        <loc>https://cs.vru.ac.th/content/ai-programming-tools-guide.php</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
         <loc>https://cs.vru.ac.th/content/career-opportunities-computer-science.php</loc>
         <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
+        <loc>https://cs.vru.ac.th/content/computer-science-curriculum-tracks.php</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/content/computer-science-labs-facilities.php</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
         <loc>https://cs.vru.ac.th/content/course-credit-transfer-guide.php</loc>
         <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://cs.vru.ac.th/content/direct-admission-computer-science-guide.php</loc>
+        <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>

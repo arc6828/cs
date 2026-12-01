@@ -63,6 +63,11 @@
 | [`content/course-credit-transfer-guide.php`](content/course-credit-transfer-guide.php) | บทความ: การเทียบโอนรายวิชานักศึกษาใหม่ |
 | [`content/weekday-vs-weekend-computer-science-comparison.php`](content/weekday-vs-weekend-computer-science-comparison.php) | บทความ: หลักสูตรวิทยาการคอมพิวเตอร์ ภาคจันทร์-ศุกร์ กับ เสาร์-อาทิตย์ ต่างกันอย่างไร? |
 | [`content/pre-degree-credit-bank-project.php`](content/pre-degree-credit-bank-project.php) | บทความ: โครงการสัมฤทธิบัตรปริญญาตรี หลักสูตรวิทยาการคอมพิวเตอร์ |
+| [`content/ai-programming-tools-guide.php`](content/ai-programming-tools-guide.php) | บทความ: เรียนวิทยาการคอมพิวเตอร์ยุคใหม่ ใช้ AI ตัวไหนช่วยเขียนโค้ดได้บ้าง? |
+| [`content/computer-science-labs-facilities.php`](content/computer-science-labs-facilities.php) | บทความ: พาทัวร์ 10 ห้องแล็บคอมพิวเตอร์ อาคาร 75 ปี วไลยอลงกรณ์ ไม่มีโน้ตบุ๊กส่วนตัวเรียนได้ไหม? |
+| [`content/computer-science-curriculum-tracks.php`](content/computer-science-curriculum-tracks.php) | บทความ: ปรับลดหน่วยกิตแต่เข้มข้นขึ้น เจาะลึก 3 สายวิชาเลือก วิทยาการคอมพิวเตอร์ (หลักสูตร 2570) |
+| [`content/direct-admission-computer-science-guide.php`](content/direct-admission-computer-science-guide.php) | บทความ: สมัครเรียนวิทยาการคอมพิวเตอร์ มรภ.วไลยอลงกรณ์ รับตรงตลอดปี ไม่ต้องใช้คะแนน TCAS |
+| [`content/drafts/`](content/drafts/) | โฟลเดอร์เก็บร่างบทความ (`.md`) และคู่มือสไตล์การเขียน (`WRITING-STYLE-GUIDE.md`) ปิดกั้นการเข้าถึงภายนอกด้วย `.htaccess` |
 
 ---
 
