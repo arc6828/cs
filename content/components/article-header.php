@@ -37,8 +37,10 @@
 </header>
 
 <!-- Featured Cover Image -->
-<?php if (!empty($imageUrl)) { ?>
+<?php if (!empty($imageUrl)) { 
+    $resolvedCoverUrl = function_exists('resolve_article_image') ? resolve_article_image($imageUrl, $root_path ?? '../') : $imageUrl;
+?>
     <div class="featured-image-container">
-        <img src="<?= htmlspecialchars($imageUrl) ?>" alt="<?= htmlspecialchars($title) ?>" loading="lazy" onerror="this.parentElement.style.display='none'">
+        <img src="<?= htmlspecialchars($resolvedCoverUrl) ?>" alt="<?= htmlspecialchars($title) ?>" loading="lazy" onerror="this.parentElement.style.display='none'">
     </div>
 <?php } ?>

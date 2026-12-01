@@ -249,7 +249,7 @@ $selectedCategory = isset($_GET['category']) ? trim($_GET['category']) : '';
                 <?php foreach ($articles as $row) { 
                     $rowSlug = $row['slug'] ?? "article-{$row['id']}";
                     $rowTarget = htmlspecialchars($rowSlug) . '.php';
-                    $rowImg = !empty($row['image_url']) ? $row['image_url'] : $root_path . 'images/logo5.png';
+                    $rowImg = resolve_article_image($row['image_url'] ?? '', $root_path);
                     $rowExcerpt = mb_substr(strip_tags($row['first_paragraph'] ?? $row['content'] ?? ''), 0, 140);
                     $cats = is_array($row['category'] ?? null) ? $row['category'] : [];
                     $catsJson = htmlspecialchars(json_encode($cats, JSON_UNESCAPED_UNICODE));
@@ -298,7 +298,7 @@ $selectedCategory = isset($_GET['category']) ? trim($_GET['category']) : '';
             <div class="admission-card-banner">
                 <h3>พร้อมเริ่มต้นเส้นทางสู่อาชีพสายเทคโนโลยีแล้วหรือยัง?</h3>
                 <p class="lead text-white-50 mx-auto" style="max-width: 650px; font-size: 1rem;">
-                    หลักสูตร วท.บ. วิทยาการคอมพิวเตอร์ มรภ.วไลยอลงกรณ์ เปิดรับสมัครนักศึกษาใหม่ทั้งรอบ Portfolio, โควตา และรอบทั่วไป สมัครได้ทั้งภาคปกติและภาคพิเศษเสาร์-อาทิตย์
+                    หลักสูตร วท.บ. วิทยาการคอมพิวเตอร์ มรภ.วไลยอลงกรณ์ เปิดรับสมัครนักศึกษาใหม่แบบรับตรงตลอดปี (ไม่เข้าระบบ TCAS ไม่ต้องใช้คะแนน TGAT/TPAT) ทั้งภาคปกติและภาคพิเศษเสาร์-อาทิตย์
                 </p>
                 <div class="mt-3">
                     <a href="<?= $root_path ?>admission.php" class="btn btn-light text-primary font-weight-bold px-4 py-2 mr-2 mb-2">

@@ -1,0 +1,8 @@
+# ปิดกั้นการเข้าถึงไฟล์ร่างบทความ (.md) ในโฟลเดอร์ drafts ผ่านเว็บเบราว์เซอร์และ Search Engine
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>

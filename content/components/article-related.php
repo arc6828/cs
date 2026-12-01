@@ -5,7 +5,9 @@
         <div class="row">
             <?php foreach ($relatedArticles as $rel) { 
                 $relSlug = $rel['slug'] ?? "article-{$rel['id']}";
-                $relImg = !empty($rel['image_url']) ? $rel['image_url'] : $root_path . 'images/logo5.png';
+                $relImg = function_exists('resolve_article_image') 
+                    ? resolve_article_image($rel['image_url'] ?? '', $root_path ?? '../') 
+                    : (!empty($rel['image_url']) ? $rel['image_url'] : $root_path . 'images/logo5.png');
             ?>
                 <div class="col-md-4 mb-3">
                     <div class="related-card">

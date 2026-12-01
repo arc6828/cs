@@ -147,3 +147,33 @@ function get_related_articles($currentId, $category = null, $limit = 3) {
     
     return array_slice($related, 0, $limit);
 }
+
+/**
+ * แปลง Path รูปภาพของบทความให้ถูกต้องตามตำแหน่งไฟล์ที่เรียกใช้ ($rootPath)
+ * รองรับทั้ง URL ภายนอก (https://...) และไฟล์ภายในโปรเจกต์ (เช่น images/content/thumbnails/{slug}.png)
+ */
+function resolve_article_image($imgUrl, $rootPath = '') {
+    $img = trim((string)$imgUrl);
+    if ($img === '') {
+        return $rootPath . 'images/logo5.png';
+    }
+    if (preg_match('#^(https?:)?//#i', $img) || strpos($img, '/') === 0 || strpos($img, '../') === 0) {
+        return $img;
+    }
+    return $rootPath . $img;
+}
+
+/**
+ * แปลง Path รูปภาพให้เป็น Absolute URL สำหรับแท็ก SEO OpenGraph (og:image / twitter:image)
+ */
+function resolve_article_og_image($imgUrl, $siteBase = 'https://cs.vru.ac.th/') {
+    $img = trim((string)$imgUrl);
+    if ($img === '') {
+        return rtrim($siteBase, '/') . '/images/logo5.png';
+    }
+    if (preg_match('#^https?://#i', $img)) {
+        return $img;
+    }
+    $cleanRel = preg_replace('#^(\.\./)+#', '', $img);
+    return rtrim($siteBase, '/') . '/' . ltrim($cleanRel, '/');
+}

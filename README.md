@@ -161,5 +161,7 @@ $og_image = "images/logo.png"; // รูปภาพแสดงเวลาแ�
 
 ## 🚀 7. เอกสารและระบบจัดการคอนเทนต์ (Content Strategy & Roadmap)
 
-* **[CONTENT-ROADMAP.md](CONTENT-ROADMAP.md)**: ตารางแผนพัฒนาคอนเทนต์ฉบับสมบูรณ์ (คลังบทความที่เผยแพร่แล้ว, แผนงานบทความใหม่ในอนาคต, ปฏิทินรับสมัคร TCAS และเช็กลิสต์การผลิตบทความ)
+* **[CONTENT-ROADMAP.md](CONTENT-ROADMAP.md)**: ตารางแผนพัฒนาคอนเทนต์ฉบับสมบูรณ์ (คลังบทความที่เผยแพร่แล้ว, แผนงานบทความใหม่ในอนาคต, ปฏิทินรับสมัครตรงของมหาวิทยาลัย และเช็กลิสต์การผลิตบทความ)
+* **[content/drafts/WRITING-STYLE-GUIDE.md](content/drafts/WRITING-STYLE-GUIDE.md)**: คู่มือหลักการเขียนบทความให้เป็นธรรมชาติ ไม่ติดกลิ่น AI และเทคนิคการวางโครงเรื่องให้อ่านง่าย
+* **[images/content/](images/content/)**: โฟลเดอร์จัดเก็บรูปภาพสำหรับหมวดบทความโดยเฉพาะ แยกเป็น `thumbnails/` (บังคับ 1 บทความ = 1 ภาพหน้าปกเฉพาะตัว ตั้งชื่อตาม `{slug}`) และ `inline/` (ดูรายละเอียดใน [images/content/README.md](images/content/README.md))
 * **[CONTENT-IMPROVEMENT-PLAN.md](CONTENT-IMPROVEMENT-PLAN.md)**: แผนการปฏิรูประบบบทความและสถาปัตยกรรมทางเทคนิคฉบับเจาะลึก
