@@ -83,6 +83,8 @@
 | [`sci-mbti-result.php`](sci-mbti-result.php) | หน้าแสดงผลลัพธ์แบบทดสอบ `sci-mbti` |
 | [`stakeholder.php`](stakeholder.php) | หน้าแบบสอบถามความคิดเห็นสำหรับผู้มีส่วนได้เสีย (Stakeholders) |
 | [`publication-form.php`](publication-form.php) | ระบบฟอร์มบันทึกและจัดการผลงานตีพิมพ์วิจัย Flat-file CRUD (รองรับ Auto-fill, Live Preview, Honeypot และระบบตรวจทานประจำปี) |
+| [`publication-backups.php`](publication-backups.php) | หน้าตรวจสอบและดาวน์โหลดไฟล์สำรองฐานข้อมูลผลงานตีพิมพ์ (JSON) เวอร์ชันปัจจุบันและย้อนหลังทั้งหมด |
+| [`publication-backups.php`](publication-backups.php) | หน้าคลังไฟล์สำรองข้อมูลผลงานตีพิมพ์ (JSON) สำหรับตรวจสอบ เปรียบเทียบ และดาวน์โหลดเวอร์ชันต่างๆ ใน `databases/` |
 | [`api/save-publication.php`](api/save-publication.php) | Backend API สำหรับบันทึก/แก้ไขข้อมูลผลงานลง `databases/publications.json` พร้อมระบบ Auto-backup และ Auto-ID |
 | [`api/verify-publication.php`](api/verify-publication.php) | Backend API สำหรับระบบ Clean Data ประจำปี (Verify single/all และลบสแปมตาม Immutable Gap Policy) |
 | [`cookies-policy.php`](cookies-policy.php) | นโยบายการใช้คุกกี้ (Cookies Policy) |

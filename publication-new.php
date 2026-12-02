@@ -356,6 +356,12 @@ function generateCitationHTML_PHP($pub) {
                         <a href="publication-dashboard.php" class="btn btn-outline-info btn-sm font-weight-bold mr-1">
                             <i class="fa fa-dashboard mr-1"></i> แดชบอร์ดสถิติวิจัย
                         </a>
+                        <a href="publication-backups.php" class="btn btn-outline-success btn-sm font-weight-bold mr-1">
+                            <i class="fa fa-database mr-1"></i> ดาวน์โหลด Backup
+                        </a>
+                        <a href="publication-backups.php" class="btn btn-outline-dark btn-sm font-weight-bold mr-1" title="ดาวน์โหลดไฟล์สำรองฐานข้อมูลผลงานตีพิมพ์ (JSON)">
+                            <i class="fa fa-database mr-1"></i> สำรองข้อมูล JSON
+                        </a>
                         <a href="teacher.php" class="btn btn-outline-primary btn-sm font-weight-bold mr-1">
                             <i class="fa fa-users mr-1"></i> ทำเนียบคณาจารย์
                         </a>
