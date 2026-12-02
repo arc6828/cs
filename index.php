@@ -547,6 +547,10 @@ if (file_exists($articlesJsonPath)) {
                             <h2 class="h6 font-weight-bold text-dark mb-0">เมนูสำคัญสำหรับนักศึกษา</h2>
                         </div>
                         <div class="list-group list-group-flush small">
+                            <a href="faq.php" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center font-weight-bold text-dark py-2">
+                                <span><i class="fa fa-question-circle text-primary mr-2"></i> คำถามที่พบบ่อย (FAQ)</span>
+                                <i class="fa fa-angle-right text-muted"></i>
+                            </a>
                             <a href="student-guide.php" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center font-weight-bold text-dark py-2">
                                 <span><i class="fa fa-book text-primary mr-2"></i> คู่มือนักศึกษา & แผนการเรียน</span>
                                 <i class="fa fa-angle-right text-muted"></i>

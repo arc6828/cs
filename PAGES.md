@@ -42,6 +42,7 @@
 | ไฟล์ | ชื่อหน้า / รายละเอียด |
 | :--- | :--- |
 | [`admission.php`](admission.php) | ข้อมูลการรับสมัครนักศึกษาใหม่ ปริญญาตรี (ภาคจันทร์-ศุกร์ และเสาร์-อาทิตย์) [เดิมคือ `tcas.php`] |
+| [`faq.php`](faq.php) | ศูนย์รวมคำถามที่พบบ่อย (FAQ) พร้อมระบบค้นหา ตัวกรองหมวดหมู่ ลิงก์แชร์รายข้อ และ `FAQPage` Schema (ดึงข้อมูลจาก `json/faqs.json`) |
 | [`student-guide.php`](student-guide.php) | คู่มือนักศึกษา แผนการศึกษา 4 ปี เกณฑ์สำเร็จการศึกษา และระบบบริการ [เดิมคือ `Student Guide.php`] |
 | [`project-guide.php`](project-guide.php) | คู่มือและแบบฟอร์มโครงงานนักศึกษา (หลักสูตร 65+ และ 60) [เดิมคือ `Project Guide.php`] |
 | [`internship-locations.php`](internship-locations.php) | รายชื่อและข้อมูลสถานที่ฝึกประสบการณ์วิชาชีพ / สหกิจศึกษา (ดึงข้อมูลจาก `json/internship-places.json`) [เดิมคือ `Internship location.php`] |

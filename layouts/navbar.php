@@ -73,6 +73,7 @@
                                 </a>
                                 <div class="dropdown-menu" aria-labelledby="studentDropdown">
                                     <a class="dropdown-item" href="<?php echo $root_path; ?>admission.php">รับสมัครนักศึกษาใหม่</a>
+                                    <a class="dropdown-item" href="<?php echo $root_path; ?>faq.php">คำถามที่พบบ่อย (FAQ)</a>
                                     <a class="dropdown-item" href="<?php echo $root_path; ?>student-guide.php">คู่มือนักศึกษา</a>
                                     <a class="dropdown-item" href="<?php echo $root_path; ?>project-guide.php">คู่มือโครงงานนักศึกษา</a>
                                     <a class="dropdown-item" href="<?php echo $root_path; ?>internship-locations.php">สถานที่ฝึกงานและสหกิจ</a>

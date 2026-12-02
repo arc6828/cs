@@ -1139,8 +1139,11 @@ $og_image = "https://cs.vru.ac.th/images/tcas/pr-2026-09-19.jpg";
 
                 <!-- Call to action button -->
                 <div class="text-center mt-3">
-                    <a href="http://ent.vru.ac.th/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg shadow-sm font-weight-bold">
+                    <a href="http://ent.vru.ac.th/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg shadow-sm font-weight-bold mr-2 mb-2">
                         <i class="fa fa-external-link mr-1"></i> เข้าสู่ระบบรับสมัครออนไลน์ มรภ.วไลยอลงกรณ์ (ent.vru.ac.th)
+                    </a>
+                    <a href="faq.php" class="btn btn-outline-primary btn-lg font-weight-bold mb-2">
+                        <i class="fa fa-question-circle mr-1"></i> อ่านคำถามที่พบบ่อย (FAQ)
                     </a>
                 </div>
             </div>
