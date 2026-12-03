@@ -645,36 +645,37 @@ $og_image = "https://cs.vru.ac.th/images/tcas/pr-2026-09-19.jpg";
                         <div class="col-lg-9">
                             <div class="row">
                                 <div class="col-md-6 mb-3">
-                                    <div class="small font-weight-bold text-dark mb-1"><i class="fa fa-code text-primary mr-1"></i> ภาษาโปรแกรม & การพัฒนาเว็บ:</div>
-                                    <span class="course-chip">Python</span>
-                                    <span class="course-chip">Java</span>
+                                    <div class="small font-weight-bold text-dark mb-1"><i class="fa fa-code text-primary mr-1"></i> เว็บ โมบาย & UX/UI:</div>
+                                    <span class="course-chip">Python / Java / PHP / C++</span>
                                     <span class="course-chip">JavaScript / TypeScript</span>
-                                    <span class="course-chip">PHP</span>
-                                    <span class="course-chip">C / C++</span>
-                                    <span class="course-chip">HTML5 / CSS3</span>
-                                    <span class="course-chip">Bootstrap / Tailwind</span>
+                                    <span class="course-chip">React / Next.js</span>
+                                    <span class="course-chip">Flutter / React Native</span>
+                                    <span class="course-chip">Tailwind / Bootstrap</span>
+                                    <span class="course-chip">Figma (UX/UI)</span>
                                 </div>
                                 <div class="col-md-6 mb-3">
-                                    <div class="small font-weight-bold text-dark mb-1"><i class="fa fa-database text-info mr-1"></i> ฐานข้อมูล (SQL & NoSQL):</div>
-                                    <span class="course-chip">MySQL / MariaDB</span>
-                                    <span class="course-chip">PostgreSQL</span>
-                                    <span class="course-chip">MongoDB</span>
-                                    <span class="course-chip">Database Design & Query Tuning</span>
+                                    <div class="small font-weight-bold text-dark mb-1"><i class="fa fa-database text-info mr-1"></i> ฐานข้อมูล (SQL, NoSQL & Graph):</div>
+                                    <span class="course-chip">PostgreSQL / MySQL</span>
+                                    <span class="course-chip">SQL Server</span>
+                                    <span class="course-chip">MongoDB / Redis / Firebase</span>
+                                    <span class="course-chip">Neo4j (Graph DB)</span>
+                                    <span class="course-chip">Data Warehouse</span>
                                 </div>
                                 <div class="col-md-6 mb-3">
-                                    <div class="small font-weight-bold text-dark mb-1"><i class="fa fa-cogs text-warning mr-1"></i> ปัญญาประดิษฐ์ & ข้อมูล (AI & Data):</div>
-                                    <span class="course-chip">Machine Learning</span>
-                                    <span class="course-chip">Deep Learning</span>
-                                    <span class="course-chip">Data Analytics (Pandas/NumPy)</span>
-                                    <span class="course-chip">IoT / Sensors (Arduino/ESP32)</span>
+                                    <div class="small font-weight-bold text-dark mb-1"><i class="fa fa-cogs text-warning mr-1"></i> ปัญญาประดิษฐ์, ข้อมูล & IoT:</div>
+                                    <span class="course-chip">PyTorch / TensorFlow</span>
+                                    <span class="course-chip">Generative AI & LLMs</span>
+                                    <span class="course-chip">Pandas / Scikit-learn</span>
+                                    <span class="course-chip">Data Visualization / BI</span>
+                                    <span class="course-chip">IoT (Arduino / ESP32 / RPi)</span>
                                 </div>
                                 <div class="col-md-6 mb-3">
-                                    <div class="small font-weight-bold text-dark mb-1"><i class="fa fa-cloud text-success mr-1"></i> โครงสร้างพื้นฐาน & DevOps:</div>
-                                    <span class="course-chip">Git / GitHub</span>
-                                    <span class="course-chip">Docker Container</span>
-                                    <span class="course-chip">Linux Server</span>
-                                    <span class="course-chip">Cloud Computing (GCP/Azure)</span>
-                                    <span class="course-chip">Cybersecurity</span>
+                                    <div class="small font-weight-bold text-dark mb-1"><i class="fa fa-cloud text-success mr-1"></i> Cloud, Security, DevOps & QA:</div>
+                                    <span class="course-chip">Git & GitHub</span>
+                                    <span class="course-chip">Docker & Kubernetes</span>
+                                    <span class="course-chip">Linux & Cloud (GCP/AWS/Azure)</span>
+                                    <span class="course-chip">Postman & Playwright (QA)</span>
+                                    <span class="course-chip">Cybersecurity & Network</span>
                                 </div>
                             </div>
                         </div>
