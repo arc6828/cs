@@ -8,12 +8,18 @@
 // Auto-restore database if missing from latest backup
 $dbPath = __DIR__ . '/databases/publications.json';
 if (!file_exists($dbPath)) {
-    $backups = glob(__DIR__ . '/databases/publications-backup-*.json');
+    $backups = glob(__DIR__ . '/databases/backups/verified/publications-backup-*.json') ?: glob(__DIR__ . '/databases/publications-backup-*.json');
     if (!empty($backups)) {
         rsort($backups);
         copy($backups[0], $dbPath);
     }
 }
+
+// Restrict verification buttons to localhost only
+$remoteAddr = $_SERVER['REMOTE_ADDR'] ?? '';
+$httpHost = strtolower(explode(':', $_SERVER['HTTP_HOST'] ?? '')[0]);
+$isLocalhost = in_array($remoteAddr, ['127.0.0.1', '::1'], true)
+    && in_array($httpHost, ['localhost', '127.0.0.1', '[::1]'], true);
 
 $publications = [];
 if (file_exists($dbPath)) {
@@ -460,11 +466,13 @@ function generateCitationHTML_PHP($pub) {
                         </div>
                     </div>
 
+                    <?php if ($isLocalhost): ?>
                     <div id="batchVerifyContainer" style="display: <?php echo ($pendingCount > 0) ? 'inline-block' : 'none'; ?>;">
                         <button type="button" class="btn btn-sm btn-success font-weight-bold" id="btnBatchVerifyAll">
                             <i class="fa fa-check-square-o mr-1"></i> ยืนยันข้อมูลรอบปีนี้ทั้งหมด (Verify All)
                         </button>
                     </div>
+                    <?php endif; ?>
                 </div>
 
                 <!-- Secondary Row: Citation Style Selection -->
@@ -538,7 +546,9 @@ function generateCitationHTML_PHP($pub) {
                                                 $actionBtns = '';
                                                 if (($pub['status'] ?? 'verified') === 'pending_review') {
                                                     $statusBadge = ' <span class="badge badge-warning text-dark font-weight-normal px-2 py-1 ml-1" style="font-size:0.8rem;"><i class="fa fa-clock-o mr-1"></i>รอตรวจทานประจำปี</span>';
-                                                    $actionBtns = ' <button type="button" class="btn btn-outline-success btn-sm py-0 px-2 font-weight-bold ml-1 btn-verify-item" data-id="' . htmlspecialchars($pub['id']) . '" title="ยืนยันความถูกต้องผลงานนี้"><i class="fa fa-check"></i> ยืนยัน</button>';
+                                                    if ($isLocalhost) {
+                                                        $actionBtns = ' <button type="button" class="btn btn-outline-success btn-sm py-0 px-2 font-weight-bold ml-1 btn-verify-item" data-id="' . htmlspecialchars($pub['id']) . '" title="ยืนยันความถูกต้องผลงานนี้"><i class="fa fa-check"></i> ยืนยัน</button>';
+                                                    }
                                                 } else {
                                                     $statusBadge = ' <span class="badge badge-light border text-success font-weight-normal px-2 py-1 ml-1" style="font-size:0.8rem;"><i class="fa fa-check-circle mr-1"></i>ตรวจสอบแล้ว</span>';
                                                 }
@@ -657,6 +667,7 @@ function generateCitationHTML_PHP($pub) {
         let currentStyle = 'mko2';
         let currentStatusFilter = '';
         let filteredData = [...publicationsData];
+        const isLocalhost = <?= $isLocalhost ? 'true' : 'false'; ?>;
         let dataTableInstance = null;
 
         document.addEventListener("DOMContentLoaded", function() {
@@ -881,7 +892,7 @@ function generateCitationHTML_PHP($pub) {
             if (cAll) cAll.innerText = publicationsData.length;
             if (cVer) cVer.innerText = verified;
             if (cPen) cPen.innerText = pending;
-            if (bCont) bCont.style.display = (pending > 0) ? 'inline-block' : 'none';
+            if (bCont) bCont.style.display = (isLocalhost && pending > 0) ? 'inline-block' : 'none';
         }
 
         function applyFilters() {
@@ -1169,7 +1180,9 @@ function generateCitationHTML_PHP($pub) {
                 let actionBtns = '';
                 if ((pub.status || 'verified') === 'pending_review') {
                     statusBadge = ` <span class="badge badge-warning text-dark font-weight-normal px-2 py-1 ml-1" style="font-size:0.8rem;"><i class="fa fa-clock-o mr-1"></i>รอตรวจทานประจำปี</span>`;
-                    actionBtns = ` <button type="button" class="btn btn-outline-success btn-sm py-0 px-2 font-weight-bold ml-1 btn-verify-item" data-id="${pub.id}" title="ยืนยันความถูกต้องผลงานนี้"><i class="fa fa-check"></i> ยืนยัน</button>`;
+                    if (isLocalhost) {
+                        actionBtns = ` <button type="button" class="btn btn-outline-success btn-sm py-0 px-2 font-weight-bold ml-1 btn-verify-item" data-id="${pub.id}" title="ยืนยันความถูกต้องผลงานนี้"><i class="fa fa-check"></i> ยืนยัน</button>`;
+                    }
                 } else {
                     statusBadge = ` <span class="badge badge-light border text-success font-weight-normal px-2 py-1 ml-1" style="font-size:0.8rem;"><i class="fa fa-check-circle mr-1"></i>ตรวจสอบแล้ว</span>`;
                 }
@@ -1224,7 +1237,7 @@ function generateCitationHTML_PHP($pub) {
                     <td class="text-center">
                         ${(pub.status || 'verified') === 'pending_review' 
                             ? `<span class="badge badge-warning text-dark d-block mb-1 font-weight-normal" style="font-size:0.75rem;"><i class="fa fa-clock-o mr-1"></i>รอตรวจ</span>
-                               <button type="button" class="btn btn-outline-success btn-sm py-0 px-1 btn-verify-item" data-id="${pub.id}" title="ยืนยันผลงาน"><i class="fa fa-check"></i></button>
+                               ${isLocalhost ? `<button type="button" class="btn btn-outline-success btn-sm py-0 px-1 btn-verify-item" data-id="${pub.id}" title="ยืนยันผลงาน"><i class="fa fa-check"></i></button>` : ''}
                                <button type="button" class="btn btn-outline-danger btn-sm py-0 px-1 btn-delete-item" data-id="${pub.id}" title="ลบผลงาน (เฉพาะรายการที่ยังไม่ยืนยัน)"><i class="fa fa-trash"></i></button>`
                             : `<span class="badge badge-light border text-success d-block mb-1 font-weight-normal" style="font-size:0.75rem;"><i class="fa fa-check-circle mr-1"></i>Cleaned</span>`
                         }

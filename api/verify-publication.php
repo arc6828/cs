@@ -24,6 +24,17 @@ $action = strtolower(trim($inputData['action'] ?? 'verify'));
 $targetId = strtoupper(trim($inputData['id'] ?? ''));
 $verifiedBy = trim($inputData['verified_by'] ?? 'SAR-Committee');
 
+$remoteAddr = $_SERVER['REMOTE_ADDR'] ?? '';
+$httpHost = strtolower(explode(':', $_SERVER['HTTP_HOST'] ?? '')[0]);
+$isLocalhost = in_array($remoteAddr, ['127.0.0.1', '::1'], true)
+    && in_array($httpHost, ['localhost', '127.0.0.1', '[::1]'], true);
+
+if (in_array($action, ['verify', 'verify_all'], true) && !$isLocalhost) {
+    http_response_code(403);
+    echo json_encode(['success' => false, 'error' => 'การยืนยันผลงานอนุญาตให้ทำได้เฉพาะบน localhost เท่านั้น']);
+    exit;
+}
+
 $dbPath = __DIR__ . '/../databases/publications.json';
 $databasesDir = __DIR__ . '/../databases';
 
