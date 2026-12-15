@@ -116,7 +116,7 @@ php databases/build_publications.php publications-backup-20261116.json
 ```
 
 ### ความสามารถของสคริปต์:
-1. **Auto-Detect Latest Backup:** ตรวจสอบและเลือกไฟล์สำรองล่าสุดตามวันที่ `YYYYMMDD` และ modification time โดยอัตโนมัติ
+1. **Auto-Detect Latest Backup:** ค้นหาและเลือกไฟล์สำรองล่าสุดจาก `databases/backups/verified/publications-backup-*.json` ตามวันที่ `YYYYMMDD` และ modification time โดยอัตโนมัติ (รองรับการระบุชื่อไฟล์จากทั้ง `backups/verified/` และ `backups/auto/`)
 2. **Metadata Preservation:** รักษาฟิลด์ใหม่ทั้งหมด (เช่น `journal_id`, `tier`, `status`, `verified_at`, `verified_by`) ไม่ให้สูญหาย
 3. **Faculty & Date Normalization:** ซิงค์รหัสอาจารย์ (`teacher_ids`) และวันที่ไทย/สากลให้ครบถ้วน
 4. **Chronological Sorting:** เรียงลำดับจากปีล่าสุด (พ.ศ. ใหม่สุด ➔ เก่าสุด) ตามข้อกำหนดระบบ
@@ -124,4 +124,39 @@ php databases/build_publications.php publications-backup-20261116.json
 
 ---
 
-*บันทึกข้อตกลงเมื่อ: 17 พฤศจิกายน 2569 (ปรับปรุงล่าสุด: 25 พฤศจิกายน 2569)*
+## 🖥️ 7. การตั้งค่าสิทธิ์บน Server จริง (CentOS / Apache + PHP-FPM)
+
+เนื่องจาก Web Server (`httpd` และ `php-fpm`) บน CentOS รันด้วย user `apache` ขณะที่ SSH/Git รันด้วย user `cs` หลังจาก `git pull` และรัน `php databases/build_publications.php` แล้ว **ต้องกำหนดสิทธิ์เฉพาะจุดที่เว็บต้องเขียน** เพื่อให้บันทึกผ่านหน้าเว็บได้โดยไม่กระทบ `git pull`:
+
+```bash
+# 1. ให้สิทธิ์ user apache เขียนไฟล์ฐานข้อมูล publications.json
+sudo chown cs:apache databases/publications.json
+sudo chmod 664 databases/publications.json
+
+# 2. ให้สิทธิ์ user apache สร้างไฟล์ Auto-Backup รายวันใน databases/backups/auto/
+sudo chown -R cs:apache databases/backups/auto/
+sudo chmod 775 databases/backups/auto/
+```
+
+### กรณี Server เปิด SELinux (`Enforcing`)
+ตรวจสอบสถานะด้วย `getenforce` หากผลลัพธ์ขึ้นว่า `Enforcing` ให้รันคำสั่งเพิ่ม:
+
+```bash
+sudo chcon -t httpd_sys_rw_content_t databases/publications.json
+sudo chcon -R -t httpd_sys_rw_content_t databases/backups/auto/
+```
+
+*(หรือตั้งค่าถาวรด้วย `semanage fcontext` + `restorecon`:)*
+```bash
+sudo semanage fcontext -a -t httpd_sys_rw_content_t "$(pwd)/databases/publications\.json"
+sudo semanage fcontext -a -t httpd_sys_rw_content_t "$(pwd)/databases/backups/auto(/.*)?"
+sudo restorecon -Rv databases/publications.json databases/backups/auto/
+```
+
+### โครงสร้างโฟลเดอร์ Backup:
+* `databases/backups/verified/` — เก็บไฟล์ Backup ที่ผ่านการตรวจสอบแล้ว (**Track ใน Git**)
+* `databases/backups/auto/` — เก็บไฟล์ Auto-Backup รายวันที่สร้างอัตโนมัติก่อนแก้ไข/ยืนยัน/ลบ (**Ignore ใน Git**)
+
+---
+
+*บันทึกข้อตกลงเมื่อ: 17 พฤศจิกายน 2569 (ปรับปรุงล่าสุด: 15 ธันวาคม 2569)*
