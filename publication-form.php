@@ -315,7 +315,7 @@ $og_url = "https://cs.vru.ac.th/publication-form.php";
             <nav aria-label="breadcrumb">
                 <ol class="breadcrumb bg-transparent p-0 mb-3" style="font-size: 0.9rem;">
                     <li class="breadcrumb-item"><a href="index.php" class="text-primary">หน้าหลัก</a></li>
-                    <li class="breadcrumb-item"><a href="publication-new.php" class="text-primary">ผลงานตีพิมพ์วิชาการ</a></li>
+                    <li class="breadcrumb-item"><a href="publication.php" class="text-primary">ผลงานตีพิมพ์วิชาการ</a></li>
                     <li class="breadcrumb-item active" aria-current="page"><?= $isEdit ? 'แก้ไขผลงาน' : 'บันทึกผลงานใหม่'; ?></li>
                 </ol>
             </nav>
@@ -335,7 +335,7 @@ $og_url = "https://cs.vru.ac.th/publication-form.php";
                         </p>
                     </div>
                     <div class="mt-3 mt-md-0">
-                        <a href="publication-new.php" class="btn btn-outline-light btn-sm px-3 py-2 font-weight-bold" style="border-radius: 8px;">
+                        <a href="publication.php" class="btn btn-outline-light btn-sm px-3 py-2 font-weight-bold" style="border-radius: 8px;">
                             <i class="fa fa-arrow-left mr-1"></i> กลับหน้ารายการผลงาน
                         </a>
                     </div>
@@ -629,7 +629,7 @@ $og_url = "https://cs.vru.ac.th/publication-form.php";
 
                 <!-- Action Buttons -->
                 <div class="d-flex flex-wrap align-items-center justify-content-between mb-5 gap-3">
-                    <a href="publication-new.php" class="btn btn-outline-secondary px-4 py-2" style="border-radius: 8px;">
+                    <a href="publication.php" class="btn btn-outline-secondary px-4 py-2" style="border-radius: 8px;">
                         <i class="fa fa-times mr-1"></i> ยกเลิก
                     </a>
 
@@ -667,7 +667,7 @@ $og_url = "https://cs.vru.ac.th/publication-form.php";
                     <p class="text-secondary" id="modalMessage">บันทึกข้อมูลผลงานเรียบร้อยแล้ว</p>
                 </div>
                 <div class="modal-footer bg-light justify-content-center p-3">
-                    <a href="publication-new.php" class="btn btn-primary px-4 py-2 font-weight-bold" style="border-radius: 8px;">
+                    <a href="publication.php" class="btn btn-primary px-4 py-2 font-weight-bold" style="border-radius: 8px;">
                         ไปยังหน้ารายการผลงาน
                     </a>
                     <button type="button" class="btn btn-outline-secondary px-4 py-2 font-weight-bold" data-dismiss="modal" style="border-radius: 8px;" onclick="window.location.href='publication-form.php'">
@@ -898,7 +898,7 @@ $og_url = "https://cs.vru.ac.th/publication-form.php";
                     .then(data => {
                         if (data.success) {
                             alert(data.message || 'ลบรายการเรียบร้อยแล้ว');
-                            window.location.href = 'publication-new.php';
+                            window.location.href = 'publication.php';
                         } else {
                             btnDelete.disabled = false;
                             btnDelete.innerHTML = '<i class="fa fa-trash mr-1"></i> ลบรายการนี้';

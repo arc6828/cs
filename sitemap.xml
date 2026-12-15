@@ -31,8 +31,8 @@
         <priority>0.90</priority>
     </url>
     <url>
-        <loc>https://cs.vru.ac.th/publication-new.php</loc>
-        <lastmod>2026-11-25</lastmod>
+        <loc>https://cs.vru.ac.th/publication.php</loc>
+        <lastmod>2026-12-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.90</priority>
     </url>
@@ -274,12 +274,6 @@
         <loc>https://cs.vru.ac.th/policy.php</loc>
         <lastmod>2026-11-25</lastmod>
         <changefreq>yearly</changefreq>
-        <priority>0.60</priority>
-    </url>
-    <url>
-        <loc>https://cs.vru.ac.th/publication.php</loc>
-        <lastmod>2026-11-25</lastmod>
-        <changefreq>monthly</changefreq>
         <priority>0.60</priority>
     </url>
     <url>

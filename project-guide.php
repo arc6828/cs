@@ -688,7 +688,7 @@ $projectForms = [
                         </div>
                         <ul class="list-unstyled mb-3" style="line-height: 2; font-size: 0.92rem;">
                             <li>
-                                <a href="publication-new.php" class="text-primary font-weight-bold">
+                                <a href="publication.php" class="text-primary font-weight-bold">
                                     <i class="fa fa-book text-muted mr-1"></i> คลังผลงานวิจัยของหลักสูตร
                                 </a>
                             </li>

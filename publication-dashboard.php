@@ -284,7 +284,7 @@ $tierPieData = [
                 <ol class="breadcrumb bg-light py-2 px-3 rounded">
                     <li class="breadcrumb-item"><a href="index.php"><i class="fa fa-home"></i> หน้าแรก</a></li>
                     <li class="breadcrumb-item"><a href="teacher.php">อาจารย์และบุคลากร</a></li>
-                    <li class="breadcrumb-item"><a href="publication-new.php">ผลงานตีพิมพ์และงานวิจัย</a></li>
+                    <li class="breadcrumb-item"><a href="publication.php">ผลงานตีพิมพ์และงานวิจัย</a></li>
                     <li class="breadcrumb-item active" aria-current="page">แดชบอร์ดสถิติวิจัย</li>
                 </ol>
             </nav>
@@ -301,7 +301,7 @@ $tierPieData = [
                         </p>
                     </div>
                     <div class="mt-3 mt-lg-0">
-                        <a href="publication-new.php" class="btn btn-primary btn-sm font-weight-bold mr-1">
+                        <a href="publication.php" class="btn btn-primary btn-sm font-weight-bold mr-1">
                             <i class="fa fa-list-ol mr-1"></i> รายการผลงานวิจัย (<?php echo $totalPubs; ?> เรื่อง)
                         </a>
                         <a href="teacher.php" class="btn btn-outline-primary btn-sm font-weight-bold">
@@ -322,7 +322,7 @@ $tierPieData = [
                 <div class="row">
                     <!-- Total -->
                     <div class="col-lg-4 col-md-4 col-12 mb-2 mb-md-0">
-                        <a href="publication-new.php" class="dashboard-metric-card text-center" title="คลิกเพื่อดูผลงานทั้งหมด">
+                        <a href="publication.php" class="dashboard-metric-card text-center" title="คลิกเพื่อดูผลงานทั้งหมด">
                             <div class="d-flex align-items-center justify-content-between mb-1">
                                 <span class="dashboard-metric-lbl text-primary font-weight-bold">ผลงานทั้งหมด</span>
                                 <i class="fa fa-book text-primary dashboard-metric-icon"></i>
@@ -333,7 +333,7 @@ $tierPieData = [
                     </div>
                     <!-- Journal -->
                     <div class="col-lg-4 col-md-4 col-12 mb-2 mb-md-0">
-                        <a href="publication-new.php?tier=journal" class="dashboard-metric-card text-center" title="คลิกเพื่อกรองเฉพาะบทความวารสาร">
+                        <a href="publication.php?tier=journal" class="dashboard-metric-card text-center" title="คลิกเพื่อกรองเฉพาะบทความวารสาร">
                             <div class="d-flex align-items-center justify-content-between mb-1">
                                 <span class="dashboard-metric-lbl text-info font-weight-bold">บทความวารสาร</span>
                                 <i class="fa fa-newspaper-o text-info dashboard-metric-icon"></i>
@@ -344,7 +344,7 @@ $tierPieData = [
                     </div>
                     <!-- Conference -->
                     <div class="col-lg-4 col-md-4 col-12 mb-2 mb-md-0">
-                        <a href="publication-new.php?tier=conference" class="dashboard-metric-card text-center" title="คลิกเพื่อกรองเฉพาะการประชุมวิชาการ">
+                        <a href="publication.php?tier=conference" class="dashboard-metric-card text-center" title="คลิกเพื่อกรองเฉพาะการประชุมวิชาการ">
                             <div class="d-flex align-items-center justify-content-between mb-1">
                                 <span class="dashboard-metric-lbl text-warning font-weight-bold">การประชุมวิชาการ</span>
                                 <i class="fa fa-microphone text-warning dashboard-metric-icon"></i>
@@ -367,7 +367,7 @@ $tierPieData = [
                 <div class="row">
                     <!-- Scopus -->
                     <div class="col-lg col-md-4 col-6 mb-2 mb-lg-0">
-                        <a href="publication-new.php?tier=scopus" class="dashboard-metric-card text-center" title="คลิกเพื่อดูวารสารฐานข้อมูล Scopus">
+                        <a href="publication.php?tier=scopus" class="dashboard-metric-card text-center" title="คลิกเพื่อดูวารสารฐานข้อมูล Scopus">
                             <div class="d-flex align-items-center justify-content-between mb-1">
                                 <span class="dashboard-metric-lbl font-weight-bold" style="color: #6f42c1;">Scopus</span>
                                 <i class="fa fa-database dashboard-metric-icon" style="color: #6f42c1;"></i>
@@ -378,7 +378,7 @@ $tierPieData = [
                     </div>
                     <!-- International Journal -->
                     <div class="col-lg col-md-4 col-6 mb-2 mb-lg-0">
-                        <a href="publication-new.php?tier=journal&search=วารสารนานาชาติ" class="dashboard-metric-card text-center" title="คลิกเพื่อดูวารสารระดับนานาชาติ">
+                        <a href="publication.php?tier=journal&search=วารสารนานาชาติ" class="dashboard-metric-card text-center" title="คลิกเพื่อดูวารสารระดับนานาชาติ">
                             <div class="d-flex align-items-center justify-content-between mb-1">
                                 <span class="dashboard-metric-lbl text-primary font-weight-bold">วารสารนานาชาติ</span>
                                 <i class="fa fa-globe text-primary dashboard-metric-icon"></i>
@@ -389,7 +389,7 @@ $tierPieData = [
                     </div>
                     <!-- TCI 1 -->
                     <div class="col-lg col-md-4 col-6 mb-2 mb-lg-0">
-                        <a href="publication-new.php?tier=tci+1" class="dashboard-metric-card text-center" title="คลิกเพื่อดูวารสาร TCI 1">
+                        <a href="publication.php?tier=tci+1" class="dashboard-metric-card text-center" title="คลิกเพื่อดูวารสาร TCI 1">
                             <div class="d-flex align-items-center justify-content-between mb-1">
                                 <span class="dashboard-metric-lbl text-success font-weight-bold">TCI 1</span>
                                 <i class="fa fa-trophy text-success dashboard-metric-icon"></i>
@@ -400,7 +400,7 @@ $tierPieData = [
                     </div>
                     <!-- TCI 2 -->
                     <div class="col-lg col-md-4 col-6 mb-2 mb-lg-0">
-                        <a href="publication-new.php?tier=tci+2" class="dashboard-metric-card text-center" title="คลิกเพื่อดูวารสาร TCI 2">
+                        <a href="publication.php?tier=tci+2" class="dashboard-metric-card text-center" title="คลิกเพื่อดูวารสาร TCI 2">
                             <div class="d-flex align-items-center justify-content-between mb-1">
                                 <span class="dashboard-metric-lbl font-weight-bold" style="color: #20c997;">TCI 2</span>
                                 <i class="fa fa-certificate dashboard-metric-icon" style="color: #20c997;"></i>
@@ -411,7 +411,7 @@ $tierPieData = [
                     </div>
                     <!-- เกณฑ์ ก.พ.อ. -->
                     <div class="col-lg col-md-4 col-6 mb-2 mb-lg-0">
-                        <a href="publication-new.php?tier=กพอ" class="dashboard-metric-card text-center" title="คลิกเพื่อดูวารสารตามเกณฑ์ ก.พ.อ.">
+                        <a href="publication.php?tier=กพอ" class="dashboard-metric-card text-center" title="คลิกเพื่อดูวารสารตามเกณฑ์ ก.พ.อ.">
                             <div class="d-flex align-items-center justify-content-between mb-1">
                                 <span class="dashboard-metric-lbl font-weight-bold" style="color: #fd7e14;">เกณฑ์ ก.พ.อ.</span>
                                 <i class="fa fa-check-circle-o dashboard-metric-icon" style="color: #fd7e14;"></i>
@@ -434,7 +434,7 @@ $tierPieData = [
                 <div class="row">
                     <!-- Conf Total -->
                     <div class="col-lg-4 col-md-4 col-12 mb-2 mb-md-0">
-                        <a href="publication-new.php?tier=conference" class="dashboard-metric-card text-center" title="คลิกเพื่อดูการประชุมวิชาการทั้งหมด">
+                        <a href="publication.php?tier=conference" class="dashboard-metric-card text-center" title="คลิกเพื่อดูการประชุมวิชาการทั้งหมด">
                             <div class="d-flex align-items-center justify-content-between mb-1">
                                 <span class="dashboard-metric-lbl text-warning font-weight-bold">การประชุมวิชาการทั้งหมด</span>
                                 <i class="fa fa-microphone text-warning dashboard-metric-icon"></i>
@@ -445,7 +445,7 @@ $tierPieData = [
                     </div>
                     <!-- Conf National -->
                     <div class="col-lg-4 col-md-4 col-12 mb-2 mb-md-0">
-                        <a href="publication-new.php?tier=conference&search=ระดับชาติ" class="dashboard-metric-card text-center" title="คลิกเพื่อดูการประชุมวิชาการระดับชาติ">
+                        <a href="publication.php?tier=conference&search=ระดับชาติ" class="dashboard-metric-card text-center" title="คลิกเพื่อดูการประชุมวิชาการระดับชาติ">
                             <div class="d-flex align-items-center justify-content-between mb-1">
                                 <span class="dashboard-metric-lbl font-weight-bold" style="color: #17a2b8;">ระดับชาติ</span>
                                 <i class="fa fa-flag dashboard-metric-icon" style="color: #17a2b8;"></i>
@@ -456,7 +456,7 @@ $tierPieData = [
                     </div>
                     <!-- Conf International -->
                     <div class="col-lg-4 col-md-4 col-12 mb-2 mb-md-0">
-                        <a href="publication-new.php?tier=conference&search=ระดับนานาชาติ" class="dashboard-metric-card text-center" title="คลิกเพื่อดูการประชุมวิชาการระดับนานาชาติ">
+                        <a href="publication.php?tier=conference&search=ระดับนานาชาติ" class="dashboard-metric-card text-center" title="คลิกเพื่อดูการประชุมวิชาการระดับนานาชาติ">
                             <div class="d-flex align-items-center justify-content-between mb-1">
                                 <span class="dashboard-metric-lbl font-weight-bold" style="color: #6f42c1;">ระดับนานาชาติ</span>
                                 <i class="fa fa-globe dashboard-metric-icon" style="color: #6f42c1;"></i>
@@ -585,7 +585,7 @@ $tierPieData = [
                                             </div>
                                         </td>
                                         <td>
-                                            <a href="publication-new.php?year=<?php echo $y; ?>" class="btn btn-outline-primary btn-sm py-0 px-2 font-weight-bold">
+                                            <a href="publication.php?year=<?php echo $y; ?>" class="btn btn-outline-primary btn-sm py-0 px-2 font-weight-bold">
                                                 เปิดดู <i class="fa fa-angle-right"></i>
                                             </a>
                                         </td>
@@ -600,7 +600,7 @@ $tierPieData = [
                                     <td class="text-primary"><?php echo $totalPubs; ?> เรื่อง</td>
                                     <td><?php echo round(($statJournal / $totalPubs) * 100, 1); ?>%</td>
                                     <td>
-                                        <a href="publication-new.php" class="btn btn-primary btn-sm py-0 px-2 font-weight-bold">
+                                        <a href="publication.php" class="btn btn-primary btn-sm py-0 px-2 font-weight-bold">
                                             ดูทั้งหมด
                                         </a>
                                     </td>

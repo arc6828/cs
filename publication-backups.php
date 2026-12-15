@@ -495,7 +495,7 @@ $og_image = "https://cs.vru.ac.th/images/banner_computer_science.png";
             <nav aria-label="breadcrumb" class="mb-3">
                 <ol class="breadcrumb bg-white border py-2 px-3 rounded shadow-sm">
                     <li class="breadcrumb-item"><a href="index.php"><i class="fa fa-home"></i> หน้าแรก</a></li>
-                    <li class="breadcrumb-item"><a href="publication-new.php">ผลงานตีพิมพ์และงานวิจัย</a></li>
+                    <li class="breadcrumb-item"><a href="publication.php">ผลงานตีพิมพ์และงานวิจัย</a></li>
                     <li class="breadcrumb-item active" aria-current="page">คลังไฟล์สำรอง JSON (Backups)</li>
                 </ol>
             </nav>
@@ -512,7 +512,7 @@ $og_image = "https://cs.vru.ac.th/images/banner_computer_science.png";
                         </p>
                     </div>
                     <div class="mt-3 mt-lg-0">
-                        <a href="publication-new.php" class="btn btn-outline-primary btn-sm font-weight-bold mr-1">
+                        <a href="publication.php" class="btn btn-outline-primary btn-sm font-weight-bold mr-1">
                             <i class="fa fa-book mr-1"></i> รายการผลงานตีพิมพ์
                         </a>
                         <a href="publication-form.php" class="btn btn-purple btn-sm font-weight-bold mr-1 shadow-sm">
