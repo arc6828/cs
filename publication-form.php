@@ -633,7 +633,12 @@ $og_url = "https://cs.vru.ac.th/publication-form.php";
                         <i class="fa fa-times mr-1"></i> ยกเลิก
                     </a>
 
-                    <div class="d-flex gap-2">
+                    <div class="d-flex flex-wrap gap-2">
+                        <?php if ($isEdit && ($item['status'] ?? 'pending_review') !== 'verified'): ?>
+                        <button type="button" class="btn btn-outline-danger px-4 py-2 mr-2" id="btnDeleteItem" style="border-radius: 8px;">
+                            <i class="fa fa-trash mr-1"></i> ลบรายการนี้
+                        </button>
+                        <?php endif; ?>
                         <button type="submit" class="btn btn-submit d-flex align-items-center gap-2" id="btnSubmit">
                             <i class="fa fa-save mr-1"></i>
                             <span id="btnSubmitText"><?= $isEdit ? 'บันทึกการแก้ไขผลงาน' : '💾 บันทึกผลงานใหม่'; ?></span>
@@ -874,6 +879,39 @@ $og_url = "https://cs.vru.ac.th/publication-form.php";
                     alert('เกิดข้อผิดพลาดในการเชื่อมต่อ: ' + err.message);
                 });
             });
+
+            const btnDelete = document.getElementById('btnDeleteItem');
+            if (btnDelete) {
+                btnDelete.addEventListener('click', function() {
+                    const pubId = <?= json_encode($item['id']); ?>;
+                    if (!confirm(`ยืนยันการลบผลงาน ${pubId}?\n(ลบได้เฉพาะรายการที่ยังไม่ตรวจสอบเท่านั้น)`)) return;
+
+                    btnDelete.disabled = true;
+                    btnDelete.innerHTML = '<i class="fa fa-spinner fa-spin mr-1"></i> กำลังลบ...';
+
+                    fetch('api/verify-publication.php', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ action: 'delete', id: pubId })
+                    })
+                    .then(res => res.json())
+                    .then(data => {
+                        if (data.success) {
+                            alert(data.message || 'ลบรายการเรียบร้อยแล้ว');
+                            window.location.href = 'publication-new.php';
+                        } else {
+                            btnDelete.disabled = false;
+                            btnDelete.innerHTML = '<i class="fa fa-trash mr-1"></i> ลบรายการนี้';
+                            alert('เกิดข้อผิดพลาด: ' + (data.error || 'ไม่สามารถลบรายการได้'));
+                        }
+                    })
+                    .catch(err => {
+                        btnDelete.disabled = false;
+                        btnDelete.innerHTML = '<i class="fa fa-trash mr-1"></i> ลบรายการนี้';
+                        alert('เกิดข้อผิดพลาดในการเชื่อมต่อ: ' + err.message);
+                    });
+                });
+            }
         });
     </script>
 </body>

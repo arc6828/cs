@@ -3,7 +3,7 @@
  * Script to build databases/publications.json from the latest backup file.
  * 
  * Features:
- * - Automatically detects the latest valid backup (databases/publications-backup-*.json)
+ * - Automatically detects the latest valid backup (databases/backups/verified/publications-backup-*.json)
  * - Allows passing a specific backup file via CLI argument: php build_publications.php [backup_filename]
  * - Preserves all metadata fields (journal_id, tier, status, verification, etc.)
  * - Normalizes teacher mapping, ensures Thai/Gregorian date consistency
@@ -44,20 +44,36 @@ function matchTeachers($text, $teachers) {
 }
 
 // 1. Detect candidate backup files
+$verifiedBackupsDir = $databasesDir . '/backups/verified';
+$autoBackupsDir = $databasesDir . '/backups/auto';
 $argFile = $argv[1] ?? null;
 $sourceFile = null;
 
 if (!empty($argFile)) {
-    $checkPath = file_exists($argFile) ? $argFile : ($databasesDir . '/' . ltrim($argFile, '/\\'));
-    if (file_exists($checkPath)) {
-        $sourceFile = $checkPath;
-    } else {
+    $trimmedArg = ltrim($argFile, '/\\');
+    $candidates = [
+        $argFile,
+        $databasesDir . '/' . $trimmedArg,
+        $verifiedBackupsDir . '/' . $trimmedArg,
+        $autoBackupsDir . '/' . $trimmedArg,
+    ];
+    foreach ($candidates as $cand) {
+        if (file_exists($cand) && is_file($cand)) {
+            $sourceFile = $cand;
+            break;
+        }
+    }
+    if (empty($sourceFile)) {
         die("❌ Error: Specified backup file not found: {$argFile}" . PHP_EOL);
     }
 } else {
-    $backups = glob($databasesDir . '/publications-backup-*.json');
+    $backups = glob($verifiedBackupsDir . '/publications-backup-*.json') ?: [];
     if (empty($backups)) {
-        die("❌ Error: No backup files found matching 'publications-backup-*.json' in databases/" . PHP_EOL);
+        // Fallback to legacy root location if verified/ is empty
+        $backups = glob($databasesDir . '/publications-backup-*.json') ?: [];
+    }
+    if (empty($backups)) {
+        die("❌ Error: No backup files found matching 'publications-backup-*.json' in databases/backups/verified/" . PHP_EOL);
     }
 
     // Sort backups to find the latest valid production backup

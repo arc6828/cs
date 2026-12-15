@@ -800,6 +800,44 @@ function generateCitationHTML_PHP($pub) {
                 });
             });
 
+            // Single Item Delete (only unverified items)
+            document.addEventListener('click', function(e) {
+                const btn = e.target.closest('.btn-delete-item');
+                if (!btn) return;
+                const pubId = btn.getAttribute('data-id');
+                if (!pubId) return;
+                if (!confirm(`ยืนยันการลบผลงาน ${pubId}?\n(ลบได้เฉพาะรายการที่ยังไม่ตรวจสอบเท่านั้น)`)) return;
+
+                btn.disabled = true;
+                btn.innerHTML = '<i class="fa fa-spinner fa-spin"></i>';
+
+                fetch('api/verify-publication.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ action: 'delete', id: pubId })
+                })
+                .then(res => res.json())
+                .then(data => {
+                    if (data.success) {
+                        const idx = publicationsData.findIndex(p => p.id.toUpperCase() === pubId.toUpperCase());
+                        if (idx !== -1) {
+                            publicationsData.splice(idx, 1);
+                        }
+                        updateStatusCounters();
+                        applyFilters();
+                    } else {
+                        btn.disabled = false;
+                        btn.innerHTML = '<i class="fa fa-trash"></i>';
+                        alert('เกิดข้อผิดพลาด: ' + (data.error || 'ไม่สามารถลบรายการได้'));
+                    }
+                })
+                .catch(err => {
+                    btn.disabled = false;
+                    btn.innerHTML = '<i class="fa fa-trash"></i>';
+                    alert('เกิดข้อผิดพลาด: ' + err.message);
+                });
+            });
+
             // Citation Style Switcher
             document.querySelectorAll('.style-btn-group .btn').forEach(btn => {
                 btn.addEventListener('click', function() {
@@ -1186,7 +1224,8 @@ function generateCitationHTML_PHP($pub) {
                     <td class="text-center">
                         ${(pub.status || 'verified') === 'pending_review' 
                             ? `<span class="badge badge-warning text-dark d-block mb-1 font-weight-normal" style="font-size:0.75rem;"><i class="fa fa-clock-o mr-1"></i>รอตรวจ</span>
-                               <button type="button" class="btn btn-outline-success btn-sm py-0 px-1 btn-verify-item" data-id="${pub.id}" title="ยืนยันผลงาน"><i class="fa fa-check"></i></button>`
+                               <button type="button" class="btn btn-outline-success btn-sm py-0 px-1 btn-verify-item" data-id="${pub.id}" title="ยืนยันผลงาน"><i class="fa fa-check"></i></button>
+                               <button type="button" class="btn btn-outline-danger btn-sm py-0 px-1 btn-delete-item" data-id="${pub.id}" title="ลบผลงาน (เฉพาะรายการที่ยังไม่ยืนยัน)"><i class="fa fa-trash"></i></button>`
                             : `<span class="badge badge-light border text-success d-block mb-1 font-weight-normal" style="font-size:0.75rem;"><i class="fa fa-check-circle mr-1"></i>Cleaned</span>`
                         }
                         <a href="publication-form.php?id=${pub.id}" class="btn btn-outline-secondary btn-sm py-0 px-1" title="แก้ไขข้อมูล"><i class="fa fa-pencil"></i></a>

@@ -4,13 +4,18 @@
 git-cron.log
 .esd_auth
 
-# Databases directory - ignore active database files but track .gitkeep, documentation, and timestamped backups
+# Databases directory - ignore active database files but track .gitkeep, documentation, and verified backups
 databases/*
 !databases/.gitkeep
 !databases/*.php
 !databases/README.md
 !databases/journals.json
-!databases/publications-backup-*.json
-!databases/publications.backup.json
+!databases/backups/
+databases/backups/*
+!databases/backups/verified/
+!databases/backups/verified/*.json
+!databases/backups/auto/
+databases/backups/auto/*
+!databases/backups/auto/.gitkeep
 
 

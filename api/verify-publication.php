@@ -55,11 +55,15 @@ if ($fileSize > 0) {
     $publications = json_decode($content, true) ?: [];
 }
 
-// Backup before batch verify or delete
+// Backup before batch verify or delete (stored in databases/backups/auto/)
+$autoBackupDir = $databasesDir . '/backups/auto';
+if (!is_dir($autoBackupDir)) {
+    @mkdir($autoBackupDir, 0775, true);
+}
 $backupDate = date('Ymd');
-$backupPath = $databasesDir . "/publications-backup-{$backupDate}.json";
-if (!file_exists($backupPath) && !empty($publications)) {
-    file_put_contents($backupPath, json_encode($publications, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
+$backupPath = $autoBackupDir . "/publications-backup-{$backupDate}.json";
+if (is_dir($autoBackupDir) && is_writable($autoBackupDir) && !file_exists($backupPath) && !empty($publications)) {
+    @file_put_contents($backupPath, json_encode($publications, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
 }
 
 $today = date('Y-m-d');
@@ -119,19 +123,34 @@ if ($action === 'verify') {
         exit;
     }
 
-    $initialCount = count($publications);
-    // Filter out target ID, keeping gap according to Immutable Gap Policy
-    $publications = array_values(array_filter($publications, function($pub) use ($targetId) {
-        return strtoupper($pub['id']) !== $targetId;
-    }));
+    $targetPub = null;
+    foreach ($publications as $pub) {
+        if (strtoupper($pub['id'] ?? '') === $targetId) {
+            $targetPub = $pub;
+            break;
+        }
+    }
 
-    if (count($publications) === $initialCount) {
+    if ($targetPub === null) {
         flock($fp, LOCK_UN);
         fclose($fp);
         http_response_code(404);
         echo json_encode(['success' => false, 'error' => "Publication ID {$targetId} not found to delete"]);
         exit;
     }
+
+    if (($targetPub['status'] ?? 'verified') === 'verified') {
+        flock($fp, LOCK_UN);
+        fclose($fp);
+        http_response_code(403);
+        echo json_encode(['success' => false, 'error' => "ไม่สามารถลบรายการ {$targetId} ที่ตรวจสอบแล้ว (Verified) ได้"]);
+        exit;
+    }
+
+    // Filter out target ID, keeping gap according to Immutable Gap Policy
+    $publications = array_values(array_filter($publications, function($pub) use ($targetId) {
+        return strtoupper($pub['id'] ?? '') !== $targetId;
+    }));
 
     $modifiedCount = 1;
     $message = "ลบรายการ {$targetId} สำเร็จ (รหัสถูกเว้นว่างไว้ตาม Immutable Gap Policy)";

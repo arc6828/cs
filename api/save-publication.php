@@ -120,11 +120,15 @@ if ($fileSize > 0) {
     $publications = json_decode($content, true) ?: [];
 }
 
-// Auto Backup before modification
+// Auto Backup before modification (stored in databases/backups/auto/)
+$autoBackupDir = $databasesDir . '/backups/auto';
+if (!is_dir($autoBackupDir)) {
+    @mkdir($autoBackupDir, 0775, true);
+}
 $backupDate = date('Ymd');
-$backupPath = $databasesDir . "/publications-backup-{$backupDate}.json";
-if (!file_exists($backupPath) && !empty($publications)) {
-    file_put_contents($backupPath, json_encode($publications, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
+$backupPath = $autoBackupDir . "/publications-backup-{$backupDate}.json";
+if (is_dir($autoBackupDir) && is_writable($autoBackupDir) && !file_exists($backupPath) && !empty($publications)) {
+    @file_put_contents($backupPath, json_encode($publications, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
 }
 
 // 4. Handle ID (Create vs Update)
